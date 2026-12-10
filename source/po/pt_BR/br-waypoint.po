@@ -1,0 +1,3424 @@
+# Tradução do Br Waypoint para português do Brasil.
+# Gerada por IA, aguardando revisão do Anderson (docs/TRANSLATIONS.md).
+# Termos conforme a proposta de glossário (specs.md, seção 10.6).
+msgid ""
+msgstr ""
+"Project-Id-Version: br-waypoint 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 19:11-0300\n"
+"PO-Revision-Date: 2026-12-10 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Portuguese (Brazil)\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: ../build/rc-strings.cpp:1
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Repository"
+msgstr "&Repositório"
+
+#: app/dialogs/clonedialog.cpp:32
+#, kde-format
+msgctxt "@title:window"
+msgid "Clone Here"
+msgstr "Clonar aqui"
+
+#: app/dialogs/clonedialog.cpp:35
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Copies a repository from a server to a new folder here, with all its "
+"history. On GitHub and GitLab, the address is on the repository's page, "
+"under “Code”."
+msgstr ""
+"Copia um repositório de um servidor para uma pasta nova aqui, com todo o "
+"histórico. No GitHub e no GitLab, o endereço fica na página do repositório, "
+"em “Code”."
+
+#: app/dialogs/clonedialog.cpp:49 app/dialogs/connectwizard.cpp:449
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Address:"
+msgstr "Endereço:"
+
+#: app/dialogs/clonedialog.cpp:50
+#, kde-format
+msgctxt "@label:textbox"
+msgid "New folder:"
+msgstr "Pasta nova:"
+
+#: app/dialogs/clonedialog.cpp:63 app/dialogs/receivedialog.cpp:57
+#: app/dialogs/senddialog.cpp:677
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Identities and Connection"
+msgstr "Abrir Identidades e conexão"
+
+#: app/dialogs/clonedialog.cpp:65
+#, kde-format
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Clonar"
+
+#: app/dialogs/clonedialog.cpp:134
+#, kde-format
+msgctxt "@info"
+msgid "Choose a name for the new folder, without “/”."
+msgstr "Escolha um nome para a pasta nova, sem “/”."
+
+#: app/dialogs/clonedialog.cpp:136
+#, kde-format
+msgctxt "@info folder name"
+msgid ""
+"There is already a folder named “%1” here, and it is not empty. Choose "
+"another name."
+msgstr ""
+"Já existe aqui uma pasta chamada “%1”, e ela não está vazia. Escolha outro "
+"nome."
+
+#: app/dialogs/clonedialog.cpp:145
+#, kde-format
+msgctxt "@info path"
+msgid "It will be created at %1"
+msgstr "Será criada em %1"
+
+#: app/dialogs/clonedialog.cpp:150 app/dialogs/connectwizard.cpp:508
+#: app/dialogs/connectwizard.cpp:532
+#, kde-format
+msgctxt "@action:button"
+msgid "Use the Address Without It"
+msgstr "Usar o endereço sem ela"
+
+#: app/dialogs/clonedialog.cpp:203
+#, kde-format
+msgctxt "@info:progress"
+msgid "Copying the repository from the server…"
+msgstr "Copiando o repositório do servidor…"
+
+#: app/dialogs/clonedialog.cpp:220
+#, kde-format
+msgctxt "@info"
+msgid "Cloning was canceled."
+msgstr "A clonagem foi cancelada."
+
+#: app/dialogs/commandreviewdialog.cpp:27
+#, kde-format
+msgctxt "@title:window"
+msgid "Show Commands"
+msgstr "Ver comando"
+
+#: app/dialogs/commandreviewdialog.cpp:30
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Br Waypoint is about to run these commands. Run them here, or copy them to "
+"run them yourself in a terminal."
+msgstr ""
+"O Br Waypoint vai executar estes comandos. Execute-os aqui, ou copie-os para "
+"executar você mesmo num terminal."
+
+#: app/dialogs/commandreviewdialog.cpp:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Run"
+msgstr "Executar"
+
+#: app/dialogs/commandreviewdialog.cpp:44
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy"
+msgstr "Copiar"
+
+#: app/dialogs/commandreviewdialog.cpp:46
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Terminal Here"
+msgstr "Abrir terminal aqui"
+
+#: app/dialogs/conflictsdialog.cpp:31
+#, kde-format
+msgctxt "@title:window repository name"
+msgid "Conflicts — %1"
+msgstr "Conflitos — %1"
+
+#: app/dialogs/conflictsdialog.cpp:34 app/dialogs/conflictsdialog.cpp:177
+#, kde-format
+msgctxt "@info"
+msgid ""
+"These files were changed here and on the server in ways that cannot be "
+"combined by themselves. Resolve each one, then finish the merge."
+msgstr ""
+"Estes arquivos foram alterados aqui e no servidor de um jeito que não dá "
+"para combinar sozinho. Resolva cada um e depois conclua a mesclagem."
+
+#: app/dialogs/conflictsdialog.cpp:46 app/dialogs/historydialog.cpp:93
+#: app/dialogs/senddialog.cpp:130
+#, kde-format
+msgctxt "@title:column"
+msgid "File"
+msgstr "Arquivo"
+
+#: app/dialogs/conflictsdialog.cpp:46 app/dialogs/sshkeyswidget.cpp:45
+#, kde-format
+msgctxt "@title:column"
+msgid "Situation"
+msgstr "Situação"
+
+#: app/dialogs/conflictsdialog.cpp:53
+#, kde-format
+msgctxt "@action:button"
+msgid "Open in the Merge Tool"
+msgstr "Abrir na ferramenta de mesclagem"
+
+#: app/dialogs/conflictsdialog.cpp:54
+#, kde-format
+msgctxt "@action:button"
+msgid "Mark as Resolved"
+msgstr "Marcar como resolvido"
+
+#: app/dialogs/conflictsdialog.cpp:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Keep the File"
+msgstr "Manter o arquivo"
+
+#: app/dialogs/conflictsdialog.cpp:56
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove the File"
+msgstr "Remover o arquivo"
+
+#: app/dialogs/conflictsdialog.cpp:70 app/dialogs/conflictsdialog.cpp:179
+#, kde-format
+msgctxt "@action:button"
+msgid "Finish Merge"
+msgstr "Concluir mesclagem"
+
+#: app/dialogs/conflictsdialog.cpp:72 app/dialogs/conflictsdialog.cpp:180
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel Merge…"
+msgstr "Cancelar mesclagem…"
+
+#: app/dialogs/conflictsdialog.cpp:116
+#, kde-format
+msgctxt "@item conflict situation"
+msgid "Changed here and on the server"
+msgstr "Alterado aqui e no servidor"
+
+#: app/dialogs/conflictsdialog.cpp:119
+#, kde-format
+msgctxt "@item conflict situation"
+msgid "Created here and on the server"
+msgstr "Criado aqui e no servidor"
+
+#: app/dialogs/conflictsdialog.cpp:122
+#, kde-format
+msgctxt "@item conflict situation"
+msgid "Removed here, changed on the server"
+msgstr "Removido aqui, alterado no servidor"
+
+#: app/dialogs/conflictsdialog.cpp:125
+#, kde-format
+msgctxt "@item conflict situation"
+msgid "Changed here, removed on the server"
+msgstr "Alterado aqui, removido no servidor"
+
+#: app/dialogs/conflictsdialog.cpp:128
+#, kde-format
+msgctxt "@item conflict situation"
+msgid "Removed here and on the server"
+msgstr "Removido aqui e no servidor"
+
+#: app/dialogs/conflictsdialog.cpp:131
+#, kde-format
+msgctxt "@item conflict situation"
+msgid "Added here"
+msgstr "Adicionado aqui"
+
+#: app/dialogs/conflictsdialog.cpp:134
+#, kde-format
+msgctxt "@item conflict situation"
+msgid "Added on the server"
+msgstr "Adicionado no servidor"
+
+#: app/dialogs/conflictsdialog.cpp:138
+#, kde-format
+msgctxt "@item conflict situation, then a note"
+msgid "%1 (symbolic link)"
+msgstr "%1 (link simbólico)"
+
+#: app/dialogs/conflictsdialog.cpp:174
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Your commits are being reapplied on top of the server's (rebase), and these "
+"files could not be combined by themselves. Resolve each one, then continue."
+msgstr ""
+"Seus registros estão sendo reaplicados por cima dos do servidor (rebase), e "
+"estes arquivos não puderam ser combinados sozinhos. Resolva cada um e depois "
+"continue."
+
+#: app/dialogs/conflictsdialog.cpp:179
+#, kde-format
+msgctxt "@action:button"
+msgid "Continue Rebase"
+msgstr "Continuar rebase"
+
+#: app/dialogs/conflictsdialog.cpp:180
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel Rebase…"
+msgstr "Cancelar rebase…"
+
+#: app/dialogs/conflictsdialog.cpp:196
+#, kde-format
+msgctxt "@info"
+msgid "There is no merge or rebase in progress in this repository."
+msgstr "Não há mesclagem nem rebase em andamento neste repositório."
+
+#: app/dialogs/conflictsdialog.cpp:198
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Every conflict is resolved. Continue the rebase to reapply the next commits."
+msgstr ""
+"Todos os conflitos foram resolvidos. Continue o rebase para reaplicar os "
+"próximos registros."
+
+#: app/dialogs/conflictsdialog.cpp:199
+#, kde-format
+msgctxt "@info"
+msgid "Every conflict is resolved. Finish the merge to record the result."
+msgstr ""
+"Todos os conflitos foram resolvidos. Conclua a mesclagem para registrar o "
+"resultado."
+
+#: app/dialogs/conflictsdialog.cpp:201
+#, kde-format
+msgctxt "@info"
+msgid "%1 file still in conflict."
+msgid_plural "%1 files still in conflict."
+msgstr[0] "%1 arquivo ainda em conflito."
+msgstr[1] "%1 arquivos ainda em conflito."
+
+#: app/dialogs/conflictsdialog.cpp:266
+#, kde-format
+msgctxt "@info"
+msgid "The merge tool is open. Save the result there and close it."
+msgstr ""
+"A ferramenta de mesclagem está aberta. Salve o resultado nela e feche-a."
+
+#: app/dialogs/conflictsdialog.cpp:308
+#, kde-format
+msgctxt "@info"
+msgid ""
+"One more commit was reapplied and has conflicts of its own. Resolve them, "
+"then continue."
+msgstr ""
+"Mais um registro foi reaplicado e tem conflitos próprios. Resolva-os e "
+"depois continue."
+
+#: app/dialogs/conflictsdialog.cpp:335
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Canceling the rebase brings the repository back to how it was before "
+"receiving, with your commits as they were. The server's changes are not "
+"applied now; you can receive them again later."
+msgstr ""
+"Cancelar o rebase volta o repositório para como estava antes de receber, com "
+"os seus registros como eram. As alterações do servidor não são aplicadas "
+"agora; dá para recebê-las de novo depois."
+
+#: app/dialogs/conflictsdialog.cpp:338
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Canceling the merge brings the repository back to how it was before "
+"receiving. The server's changes are not applied now; you can receive them "
+"again later."
+msgstr ""
+"Cancelar a mesclagem volta o repositório ao estado de antes de receber. As "
+"alterações do servidor não são aplicadas agora; você pode recebê-las de novo "
+"depois."
+
+#: app/dialogs/conflictsdialog.cpp:340
+#, kde-format
+msgctxt "@title:window"
+msgid "Cancel Merge?"
+msgstr "Cancelar a mesclagem?"
+
+#: app/dialogs/conflictsdialog.cpp:340
+#, kde-format
+msgctxt "@title:window"
+msgid "Cancel Rebase?"
+msgstr "Cancelar o rebase?"
+
+#: app/dialogs/conflictsdialog.cpp:341
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel Rebase"
+msgstr "Cancelar rebase"
+
+#: app/dialogs/conflictsdialog.cpp:342
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel Merge"
+msgstr "Cancelar mesclagem"
+
+#: app/dialogs/conflictsdialog.cpp:343
+#, kde-format
+msgctxt "@action:button"
+msgid "Keep Resolving"
+msgstr "Continuar resolvendo"
+
+#: app/dialogs/connectwizard.cpp:115 app/dialogs/connectwizard.cpp:562
+#, kde-format
+msgctxt "@title:window"
+msgid "Change the Server's Address"
+msgstr "Trocar o endereço do servidor"
+
+#: app/dialogs/connectwizard.cpp:115
+#, kde-format
+msgctxt "@title:window"
+msgid "Connect to a Server"
+msgstr "Conectar a um servidor"
+
+#: app/dialogs/connectwizard.cpp:150
+#, kde-format
+msgctxt "@title"
+msgid "Where Will the Repository Be?"
+msgstr "Onde o repositório vai ficar?"
+
+#: app/dialogs/connectwizard.cpp:151
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Br Waypoint connects this repository to a server, so its commits can be sent "
+"there and received from there."
+msgstr ""
+"O Br Waypoint liga este repositório a um servidor, para enviar os registros "
+"para lá e receber de lá."
+
+#: app/dialogs/connectwizard.cpp:155
+#, kde-format
+msgctxt "@option:radio"
+msgid "My own server, through SSH"
+msgstr "Meu próprio servidor, por SSH"
+
+#: app/dialogs/connectwizard.cpp:156
+#, kde-format
+msgctxt "@option:radio"
+msgid "I already have the address of the repository"
+msgstr "Já tenho o endereço do repositório"
+
+#: app/dialogs/connectwizard.cpp:185
+#, kde-format
+msgctxt "@title"
+msgid "How Will You Connect?"
+msgstr "Como você vai se conectar?"
+
+#: app/dialogs/connectwizard.cpp:187
+#, kde-format
+msgctxt "@info"
+msgid ""
+"GitHub and GitLab do not accept the account's password for Git: they need an "
+"SSH key or a token. This is set up once."
+msgstr ""
+"O GitHub e o GitLab não aceitam a senha da conta no Git: é preciso uma chave "
+"SSH ou um token. Isso é configurado uma vez só."
+
+#: app/dialogs/connectwizard.cpp:190
+#, kde-format
+msgctxt "@option:radio"
+msgid "With an SSH key (recommended)"
+msgstr "Com uma chave SSH (recomendado)"
+
+#: app/dialogs/connectwizard.cpp:191
+#, kde-format
+msgctxt "@option:radio"
+msgid "Through HTTPS, with a token"
+msgstr "Por HTTPS, com um token"
+
+#: app/dialogs/connectwizard.cpp:243
+#, kde-format
+msgctxt "@info"
+msgid ""
+"When Git asks, type your user name and paste the token in the password "
+"field; check “remember” to keep it in the KDE wallet. Br Waypoint never sees "
+"the token."
+msgstr ""
+"Quando o Git pedir, digite seu nome de usuário e cole o token no campo de "
+"senha; marque “lembrar” para guardá-lo na carteira do KDE. O Br Waypoint "
+"nunca vê o token."
+
+#: app/dialogs/connectwizard.cpp:248
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Create a fine-grained token with access only to this repository, the "
+"permission “Contents: Read and write” and an expiration date. When it "
+"expires, sending fails and you create another one."
+msgstr ""
+"Crie um token refinado (fine-grained), com acesso só a este repositório, a "
+"permissão “Contents: Read and write” e prazo de validade. Quando ele vencer, "
+"o envio falha e você cria outro."
+
+#: app/dialogs/connectwizard.cpp:251 app/dialogs/identitiesdialog.cpp:147
+#, kde-format
+msgctxt "@action:button"
+msgid "Open GitHub's Token Page"
+msgstr "Abrir a página de tokens do GitHub"
+
+#: app/dialogs/connectwizard.cpp:255
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Create a personal access token with the scope “write_repository” and an "
+"expiration date."
+msgstr ""
+"Crie um token de acesso pessoal com o escopo “write_repository” e prazo de "
+"validade."
+
+#: app/dialogs/connectwizard.cpp:257 app/dialogs/identitiesdialog.cpp:148
+#, kde-format
+msgctxt "@action:button"
+msgid "Open GitLab's Token Page"
+msgstr "Abrir a página de tokens do GitLab"
+
+#: app/dialogs/connectwizard.cpp:261
+#, kde-format
+msgctxt "@info"
+msgid "Your server tells which user and token, or password, to use."
+msgstr "O seu servidor informa qual usuário e token, ou senha, usar."
+
+#: app/dialogs/connectwizard.cpp:276
+#, kde-format
+msgctxt "@info"
+msgid ""
+"On the page that opens, do not check “Add README”, “.gitignore” or "
+"“license”. The repository must be born empty, because its content is already "
+"on this computer."
+msgstr ""
+"Na página que vai abrir, não marque “Add README”, “.gitignore” nem "
+"“license”. O repositório precisa nascer vazio, porque o conteúdo já está "
+"neste computador."
+
+#: app/dialogs/connectwizard.cpp:279
+#, kde-format
+msgctxt "@action:button"
+msgid "Open GitHub to Create the Repository"
+msgstr "Abrir o GitHub para criar o repositório"
+
+#: app/dialogs/connectwizard.cpp:287
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The page comes filled with the folder's name, as a private repository; for a "
+"public one, change it there. After creating it, copy its address and "
+"continue. If the repository already exists, just continue."
+msgstr ""
+"A página já vem preenchida com o nome da pasta, como repositório privado; "
+"para um público, troque a opção lá mesmo. Depois de criar, copie o endereço "
+"e continue. Se o repositório já existe, é só continuar."
+
+#: app/dialogs/connectwizard.cpp:297
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "your user name or group"
+msgstr "seu nome de usuário ou grupo"
+
+#: app/dialogs/connectwizard.cpp:298
+#, kde-format
+msgctxt "@option:check"
+msgid "The project already exists on GitLab"
+msgstr "O projeto já existe no GitLab"
+
+#: app/dialogs/connectwizard.cpp:299
+#, kde-format
+msgctxt "@action:button"
+msgid "Open GitLab's New Project Page"
+msgstr "Abrir a página de novo projeto do GitLab"
+
+#: app/dialogs/connectwizard.cpp:304
+#, kde-format
+msgctxt "@label:textbox"
+msgid "User or group on GitLab:"
+msgstr "Usuário ou grupo no GitLab:"
+
+#: app/dialogs/connectwizard.cpp:308
+#, kde-format
+msgctxt "@info"
+msgid ""
+"GitLab creates the project when it receives the first send, as a private "
+"project. Paths that were already used or renamed do not work: in that case, "
+"create the project on GitLab's page."
+msgstr ""
+"O GitLab cria o projeto ao receber o primeiro envio, como projeto privado. "
+"Caminhos já usados ou renomeados não funcionam: nesse caso, crie o projeto "
+"pela página do GitLab."
+
+#: app/dialogs/connectwizard.cpp:319
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "user@server"
+msgstr "usuário@servidor"
+
+#: app/dialogs/connectwizard.cpp:322
+#, kde-format
+msgctxt "@option:check"
+msgid "The repository already exists on the server"
+msgstr "O repositório já existe no servidor"
+
+#: app/dialogs/connectwizard.cpp:323
+#, kde-format
+msgctxt "@action:button"
+msgid "Create on the Server"
+msgstr "Criar no servidor"
+
+#: app/dialogs/connectwizard.cpp:334
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Server:"
+msgstr "Servidor:"
+
+#: app/dialogs/connectwizard.cpp:335
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Path on the server:"
+msgstr "Caminho no servidor:"
+
+#: app/dialogs/connectwizard.cpp:339
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Br Waypoint creates an empty repository on the server through SSH. A "
+"relative path starts at your home folder on the server."
+msgstr ""
+"O Br Waypoint cria um repositório vazio no servidor por SSH. Um caminho "
+"relativo começa na sua pasta pessoal no servidor."
+
+#: app/dialogs/connectwizard.cpp:388
+#, kde-format
+msgctxt "@title"
+msgid "Create the Repository on GitHub"
+msgstr "Criar o repositório no GitHub"
+
+#: app/dialogs/connectwizard.cpp:391
+#, kde-format
+msgctxt "@title"
+msgid "The Project on GitLab"
+msgstr "O projeto no GitLab"
+
+#: app/dialogs/connectwizard.cpp:394
+#, kde-format
+msgctxt "@title"
+msgid "Create the Repository on the Server"
+msgstr "Criar o repositório no servidor"
+
+#: app/dialogs/connectwizard.cpp:405
+#, kde-format
+msgctxt "@info"
+msgid "Type the server as “server” or “user@server”, without spaces."
+msgstr "Digite o servidor como “servidor” ou “usuário@servidor”, sem espaços."
+
+#: app/dialogs/connectwizard.cpp:409
+#, kde-format
+msgctxt "@info"
+msgid "Type a path on the server that does not start with “-”."
+msgstr "Digite um caminho no servidor que não comece com “-”."
+
+#: app/dialogs/connectwizard.cpp:413
+#, kde-format
+msgctxt "@info:progress"
+msgid "Creating the repository on the server…"
+msgstr "Criando o repositório no servidor…"
+
+#: app/dialogs/connectwizard.cpp:421 app/dialogs/identitiesdialog.cpp:411
+#, kde-format
+msgctxt "@info"
+msgid "The program ssh is not installed. Install the package “openssh-client”."
+msgstr "O programa ssh não está instalado. Instale o pacote “openssh-client”."
+
+#: app/dialogs/connectwizard.cpp:424
+#, kde-format
+msgctxt "@info"
+msgid "Repository created on the server."
+msgstr "Repositório criado no servidor."
+
+#: app/dialogs/connectwizard.cpp:428
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The repository could not be created on the server. The original message is "
+"in the details."
+msgstr ""
+"Não foi possível criar o repositório no servidor. A mensagem original está "
+"nos detalhes."
+
+#: app/dialogs/connectwizard.cpp:439
+#, kde-format
+msgctxt "@title"
+msgid "Address of the Repository"
+msgstr "Endereço do repositório"
+
+#: app/dialogs/connectwizard.cpp:440
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Paste the address of the repository on the server. On GitHub and GitLab it "
+"is on the repository's page, under “Code”."
+msgstr ""
+"Cole o endereço do repositório no servidor. No GitHub e no GitLab, ele fica "
+"na página do repositório, em “Code”."
+
+#: app/dialogs/connectwizard.cpp:505
+#, kde-format
+msgctxt "@info address"
+msgid ""
+"The current address of the server, %1, has a user name or token in it, saved "
+"in plain text in the repository's settings. Use the address without it: Git "
+"asks for the identification when needed."
+msgstr ""
+"O endereço atual do servidor, %1, tem um nome de usuário ou token embutido, "
+"gravado em texto puro nas configurações do repositório. Use o endereço sem "
+"ele: o Git pede a identificação quando precisar."
+
+#: app/dialogs/connectwizard.cpp:518
+#, kde-format
+msgctxt "@info address"
+msgid ""
+"This repository is already connected to %1. Continuing changes the address "
+"of the server."
+msgstr ""
+"Este repositório já está ligado a %1. Continuar troca o endereço do servidor."
+
+#: app/dialogs/connectwizard.cpp:520
+#, kde-format
+msgctxt "@info address"
+msgid "Current address: %1"
+msgstr "Endereço atual: %1"
+
+#: app/dialogs/connectwizard.cpp:541
+#, kde-format
+msgctxt "@info address"
+msgid ""
+"This is the address shown in the browser. To connect with your SSH key, use "
+"its SSH form: %1"
+msgstr ""
+"Este é o endereço mostrado no navegador. Para conectar com a sua chave SSH, "
+"use a forma SSH dele: %1"
+
+#: app/dialogs/connectwizard.cpp:542
+#, kde-format
+msgctxt "@action:button"
+msgid "Use the SSH Form"
+msgstr "Usar a forma SSH"
+
+#: app/dialogs/connectwizard.cpp:559
+#, kde-format
+msgctxt "@info addresses"
+msgid "Change the address of the server from %1 to %2?"
+msgstr "Trocar o endereço do servidor de %1 para %2?"
+
+#: app/dialogs/connectwizard.cpp:563
+#, kde-format
+msgctxt "@action:button"
+msgid "Change the Address"
+msgstr "Trocar o endereço"
+
+#: app/dialogs/connectwizard.cpp:570
+#, kde-format
+msgctxt "@title"
+msgid "Test the Connection"
+msgstr "Testar a conexão"
+
+#: app/dialogs/connectwizard.cpp:571
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Br Waypoint contacts the server without changing anything, to check the "
+"address and the connection."
+msgstr ""
+"O Br Waypoint contata o servidor sem alterar nada, para conferir o endereço "
+"e a conexão."
+
+#: app/dialogs/connectwizard.cpp:577 app/dialogs/identitiesdialog.cpp:128
+#, kde-format
+msgctxt "@action:button"
+msgid "Test the Connection"
+msgstr "Testar a conexão"
+
+#: app/dialogs/connectwizard.cpp:614
+#, kde-format
+msgctxt "@info"
+msgid ""
+"On the first connection to a server, a window asks to confirm the server's "
+"fingerprint. If your key has a passphrase, it is asked too; check “remember” "
+"to keep it in the KDE wallet."
+msgstr ""
+"Na primeira conexão com um servidor, uma janela pede para confirmar a "
+"impressão digital do servidor. Se a sua chave tiver senha, ela também é "
+"pedida; marque “lembrar” para guardá-la na carteira do KDE."
+
+#: app/dialogs/connectwizard.cpp:618
+#, kde-format
+msgctxt "@info"
+msgid ""
+"If the server asks who you are, a window asks for the user name and the "
+"password: for GitHub and GitLab, paste the token as the password and check "
+"“remember”."
+msgstr ""
+"Se o servidor perguntar quem é você, uma janela pede o nome de usuário e a "
+"senha: no GitHub e no GitLab, cole o token como senha e marque “lembrar”."
+
+#: app/dialogs/connectwizard.cpp:621
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The repository is a folder on this computer: no identification is needed."
+msgstr ""
+"O repositório é uma pasta deste computador: não é preciso identificação."
+
+#: app/dialogs/connectwizard.cpp:627
+#, kde-format
+msgctxt "@info link to the service's page"
+msgid ""
+"Compare the fingerprint with the <a href=\"%1\">official list of the "
+"service</a> before answering “yes”."
+msgstr ""
+"Compare a impressão digital com a <a href=\"%1\">lista oficial do serviço</"
+"a> antes de responder “yes”."
+
+#: app/dialogs/connectwizard.cpp:639
+#, kde-format
+msgctxt "@info"
+msgid ""
+"GitLab creates the project on the first send, so there is nothing to test "
+"yet."
+msgstr ""
+"O GitLab cria o projeto no primeiro envio, então ainda não há o que testar."
+
+#: app/dialogs/connectwizard.cpp:672
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Connected. The repository on the server already has commits (it was created "
+"with a README, for example). On the first send, Br Waypoint first receives "
+"them and joins them with yours."
+msgstr ""
+"Conectado. O repositório no servidor já tem registros (foi criado com "
+"README, por exemplo). No primeiro envio, o Br Waypoint primeiro os recebe e "
+"junta com os seus."
+
+#: app/dialogs/connectwizard.cpp:675
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Connected. The repository on the server is empty, ready for the first send."
+msgstr ""
+"Conectado. O repositório no servidor está vazio, pronto para o primeiro "
+"envio."
+
+#: app/dialogs/connectwizard.cpp:687
+#, kde-format
+msgctxt "@info"
+msgid "If you connect with a token, it may have expired: create another one."
+msgstr "Se você conecta com um token, ele pode ter vencido: crie outro."
+
+#: app/dialogs/connectwizard.cpp:689
+#, kde-format
+msgctxt "@info"
+msgid "Nothing was saved. Go back to check the address or the connection."
+msgstr "Nada foi gravado. Volte para conferir o endereço ou a conexão."
+
+#: app/dialogs/connectwizard.cpp:698
+#, kde-format
+msgctxt "@title"
+msgid "Save the Server"
+msgstr "Gravar o servidor"
+
+#: app/dialogs/connectwizard.cpp:728
+#, kde-format
+msgctxt "@info"
+msgid "The address of the server did not change."
+msgstr "O endereço do servidor não mudou."
+
+#: app/dialogs/connectwizard.cpp:739
+#, kde-format
+msgctxt "@info"
+msgid "Nothing was saved."
+msgstr "Nada foi gravado."
+
+#: app/dialogs/connectwizard.cpp:746
+#, kde-format
+msgctxt "@info"
+msgid "The server could not be saved. The original message is in the details."
+msgstr ""
+"Não foi possível gravar o servidor. A mensagem original está nos detalhes."
+
+#: app/dialogs/connectwizard.cpp:754
+#, kde-format
+msgctxt "@info address"
+msgid "Server saved: %1"
+msgstr "Servidor gravado: %1"
+
+#: app/dialogs/connectwizard.cpp:758
+#, kde-format
+msgctxt "@option:check"
+msgid "Send the commits now (the server's commits are received first)"
+msgstr ""
+"Enviar os registros agora (os registros do servidor são recebidos antes)"
+
+#: app/dialogs/connectwizard.cpp:759
+#, kde-format
+msgctxt "@option:check"
+msgid "Send the commits to the server now"
+msgstr "Enviar os registros para o servidor agora"
+
+#: app/dialogs/connectwizard.cpp:761
+#, kde-format
+msgctxt "@option:check"
+msgid "Record the files and send them now"
+msgstr "Registrar os arquivos e enviá-los agora"
+
+#: app/dialogs/failuretexts.cpp:20
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Another program is using this repository. Wait for it to finish and try "
+"again."
+msgstr ""
+"Outro programa está usando este repositório. Espere ele terminar e tente de "
+"novo."
+
+#: app/dialogs/failuretexts.cpp:22
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Git refuses to work with this repository because it belongs to another user."
+msgstr ""
+"O Git se recusa a trabalhar com este repositório porque ele pertence a outro "
+"usuário."
+
+#: app/dialogs/failuretexts.cpp:24
+#, kde-format
+msgctxt "@info"
+msgid "The server refused a file that is too large."
+msgstr "O servidor recusou um arquivo grande demais."
+
+#: app/dialogs/failuretexts.cpp:26
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The server did not find this repository, or you have no access to it. Check "
+"the address of the server."
+msgstr ""
+"O servidor não encontrou este repositório, ou você não tem acesso a ele. "
+"Confira o endereço do servidor."
+
+#: app/dialogs/failuretexts.cpp:28
+#, kde-format
+msgctxt "@info"
+msgid "Could not identify you to the server."
+msgstr "Não foi possível se identificar no servidor."
+
+#: app/dialogs/failuretexts.cpp:30
+#, kde-format
+msgctxt "@info"
+msgid "Could not reach the server. Check the internet connection."
+msgstr ""
+"Não foi possível falar com o servidor. Confira a conexão com a internet."
+
+#: app/dialogs/failuretexts.cpp:32
+#, kde-format
+msgctxt "@info"
+msgid "The checked files have no changes any more."
+msgstr "Os arquivos marcados não têm mais alterações."
+
+#: app/dialogs/failuretexts.cpp:34
+#, kde-format
+msgctxt "@info"
+msgid "Git does not know your name and e-mail yet."
+msgstr "O Git ainda não sabe seu nome e e-mail."
+
+#: app/dialogs/failuretexts.cpp:36 app/views/fileactions.cpp:191
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The merge and comparison tool is not installed. Install the package “kdiff3”."
+msgstr ""
+"A ferramenta de mesclagem e comparação não está instalada. Instale o pacote "
+"“kdiff3”."
+
+#: app/dialogs/failuretexts.cpp:40 app/window/contextbar.cpp:236
+#, kde-format
+msgctxt "@info"
+msgid "Git reported an error. The original message is in the details."
+msgstr "O Git informou um erro. A mensagem original está nos detalhes."
+
+#: app/dialogs/failuretexts.cpp:49
+#, kde-format
+msgctxt "@info"
+msgid "Paste the address of the repository on the server."
+msgstr "Cole o endereço do repositório no servidor."
+
+#: app/dialogs/failuretexts.cpp:52
+#, kde-format
+msgctxt "@info"
+msgid "This is not a valid address."
+msgstr "Este não é um endereço válido."
+
+#: app/dialogs/failuretexts.cpp:55
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Use an address that starts with https:// or ssh://, the form "
+"user@server:path, or a folder on this computer."
+msgstr ""
+"Use um endereço que comece com https:// ou ssh://, a forma "
+"usuário@servidor:caminho ou uma pasta deste computador."
+
+#: app/dialogs/failuretexts.cpp:58
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This address has a user name or token in it. It would be saved in plain text "
+"in the repository's settings, where other programs can read it. Use the "
+"address without it: Git asks for the identification when needed."
+msgstr ""
+"Este endereço tem um nome de usuário ou token embutido. Ele ficaria gravado "
+"em texto puro nas configurações do repositório, onde outros programas podem "
+"lê-lo. Use o endereço sem ele: o Git pede a identificação quando precisar."
+
+#: app/dialogs/failuretexts.cpp:66
+#, kde-format
+msgctxt "@info"
+msgid "Your commits stay saved on this computer."
+msgstr "Seus registros continuam guardados neste computador."
+
+#: app/dialogs/failuretexts.cpp:70
+#, kde-format
+msgctxt "@info"
+msgid "Changes sent to the server."
+msgstr "Alterações enviadas para o servidor."
+
+#: app/dialogs/failuretexts.cpp:71
+#, kde-format
+msgctxt "@info server address"
+msgid "Changes sent to %1."
+msgstr "Alterações enviadas para %1."
+
+#: app/dialogs/failuretexts.cpp:73
+#, kde-format
+msgctxt "@info"
+msgid "There is nothing to send: the server already has all the commits."
+msgstr "Não há nada para enviar: o servidor já tem todos os registros."
+
+#: app/dialogs/failuretexts.cpp:77 app/window/contextbar.cpp:183
+#, kde-format
+msgctxt "@info"
+msgid ""
+"You are viewing a specific commit, outside of any branch. Sending stays off "
+"until you go back to a branch."
+msgstr ""
+"Você está vendo um registro específico, fora de qualquer ramificação. O "
+"envio fica desativado até você voltar a uma ramificação."
+
+#: app/dialogs/failuretexts.cpp:80 app/dialogs/historydialog.cpp:166
+#, kde-format
+msgctxt "@info"
+msgid "There are no commits in this repository yet."
+msgstr "Ainda não há registros neste repositório."
+
+#: app/dialogs/failuretexts.cpp:82 app/dialogs/failuretexts.cpp:129
+#, kde-format
+msgctxt "@info"
+msgid "This repository is not connected to a server yet."
+msgstr "Este repositório ainda não está conectado a um servidor."
+
+#: app/dialogs/failuretexts.cpp:84
+#, kde-format
+msgctxt "@info"
+msgid "The server has changes that you do not have yet."
+msgstr "O servidor tem alterações que você ainda não tem."
+
+#: app/dialogs/failuretexts.cpp:88 app/dialogs/failuretexts.cpp:133
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The repository on the server was created with files of its own (such as a "
+"README or a license) and has no history in common with yours."
+msgstr ""
+"O repositório no servidor foi criado com arquivos próprios (como README ou "
+"licença) e não tem histórico em comum com o seu."
+
+#: app/dialogs/failuretexts.cpp:92
+#, kde-format
+msgctxt "@info"
+msgid "The server refused the changes. Its message is in the details."
+msgstr "O servidor recusou as alterações. A mensagem dele está nos detalhes."
+
+#: app/dialogs/failuretexts.cpp:96
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The server refused a file that is too large: GitHub does not accept files "
+"over 100 MB."
+msgstr ""
+"O servidor recusou um arquivo grande demais: o GitHub não aceita arquivos "
+"acima de 100 MB."
+
+#: app/dialogs/failuretexts.cpp:97
+#, kde-format
+msgctxt "@info file name"
+msgid ""
+"The server refused the file %1, which is too large: GitHub does not accept "
+"files over 100 MB."
+msgstr ""
+"O servidor recusou o arquivo %1, grande demais: o GitHub não aceita arquivos "
+"acima de 100 MB."
+
+#: app/dialogs/failuretexts.cpp:99
+#, kde-format
+msgctxt "@info"
+msgid "Sending was canceled. Nothing changed on the server."
+msgstr "Envio cancelado. Nada mudou no servidor."
+
+#: app/dialogs/failuretexts.cpp:106 app/dialogs/failuretexts.cpp:159
+#, kde-format
+msgctxt "@info"
+msgid "If you use a token, it may have expired."
+msgstr "Se você usa token, ele pode ter vencido."
+
+#: app/dialogs/failuretexts.cpp:120
+#, kde-format
+msgctxt "@info"
+msgid "Received %1 commit from the server."
+msgid_plural "Received %1 commits from the server."
+msgstr[0] "%1 registro recebido do servidor."
+msgstr[1] "%1 registros recebidos do servidor."
+
+#: app/dialogs/failuretexts.cpp:122
+#, kde-format
+msgctxt "@info"
+msgid "You already have everything that is on the server."
+msgstr "Você já tem tudo o que está no servidor."
+
+#: app/dialogs/failuretexts.cpp:124
+#, kde-format
+msgctxt "@info branch name"
+msgid "The server does not have the branch %1 yet."
+msgstr "O servidor ainda não tem a ramificação %1."
+
+#: app/dialogs/failuretexts.cpp:127
+#, kde-format
+msgctxt "@info"
+msgid ""
+"You are viewing a specific commit, outside of any branch. Go back to a "
+"branch to receive."
+msgstr ""
+"Você está vendo um registro específico, fora de qualquer ramificação. Volte "
+"para uma ramificação para receber."
+
+#: app/dialogs/failuretexts.cpp:137
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Some changes from the server conflict with yours. Resolve the conflicts to "
+"finish receiving."
+msgstr ""
+"Algumas alterações do servidor conflitam com as suas. Resolva os conflitos "
+"para terminar de receber."
+
+#: app/dialogs/failuretexts.cpp:141
+#, kde-format
+msgctxt "@info"
+msgid ""
+"You have changes not recorded yet. Record them (Send) or discard them before "
+"receiving by reapplying (rebase)."
+msgstr ""
+"Há alterações ainda não registradas. Registre-as (Enviar) ou descarte-as "
+"antes de receber reaplicando (rebase)."
+
+#: app/dialogs/failuretexts.cpp:145
+#, kde-format
+msgctxt "@info list of files"
+msgid ""
+"You have changes not recorded yet in files that the server also changed: %1. "
+"Record them (Send) before receiving."
+msgstr ""
+"Você tem alterações ainda não registradas em arquivos que o servidor também "
+"mudou: %1. Registre-as (Enviar) antes de receber."
+
+#: app/dialogs/failuretexts.cpp:150
+#, kde-format
+msgctxt "@info list of files"
+msgid ""
+"These new files, not recorded yet, have the same names as files coming from "
+"the server: %1. Record or rename them before receiving."
+msgstr ""
+"Estes arquivos novos, ainda não registrados, têm o mesmo nome de arquivos "
+"que vêm do servidor: %1. Registre-os ou renomeie-os antes de receber."
+
+#: app/dialogs/failuretexts.cpp:153
+#, kde-format
+msgctxt "@info"
+msgid "Receiving was canceled. Nothing changed in your files."
+msgstr "Recebimento cancelado. Nada mudou nos seus arquivos."
+
+#: app/dialogs/failuretexts.cpp:176 app/window/contextbar.cpp:250
+#, kde-format
+msgctxt "@action:button"
+msgid "Details"
+msgstr "Detalhes"
+
+#: app/dialogs/firstusedialog.cpp:25
+#, kde-format
+msgctxt "@title:window"
+msgid "Welcome to Br Waypoint"
+msgstr "Boas-vindas ao Br Waypoint"
+
+#: app/dialogs/firstusedialog.cpp:28
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Before the first commit, Git needs your name and e-mail: they go into every "
+"commit, and the server shows them. On GitHub, use the e-mail of your "
+"account, so the commits are linked to you."
+msgstr ""
+"Antes do primeiro registro, o Git precisa do seu nome e e-mail: eles vão em "
+"cada registro, e o servidor os mostra. No GitHub, use o e-mail da sua conta, "
+"para que os registros fiquem ligados a você."
+
+#: app/dialogs/firstusedialog.cpp:34
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "you@example.com"
+msgstr "voce@exemplo.com"
+
+#: app/dialogs/firstusedialog.cpp:36 app/dialogs/identitiesdialog.cpp:75
+#: app/dialogs/identitiesdialog.cpp:298 app/dialogs/senddialog.cpp:212
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Nome:"
+
+#: app/dialogs/firstusedialog.cpp:37 app/dialogs/identitiesdialog.cpp:76
+#: app/dialogs/identitiesdialog.cpp:299 app/dialogs/senddialog.cpp:213
+#, kde-format
+msgctxt "@label:textbox"
+msgid "E-mail:"
+msgstr "E-mail:"
+
+#: app/dialogs/firstusedialog.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid ""
+"They can be changed later in Settings › Identities and Connection, where the "
+"SSH keys are too."
+msgstr ""
+"Dá para mudar depois em Configurações › Identidades e conexão, onde também "
+"ficam as chaves SSH."
+
+#: app/dialogs/firstusedialog.cpp:46 app/dialogs/identitiesdialog.cpp:72
+#: app/dialogs/identitiesdialog.cpp:301
+#, kde-format
+msgctxt "@action:button"
+msgid "Save"
+msgstr "Salvar"
+
+#: app/dialogs/firstusedialog.cpp:49
+#, kde-format
+msgctxt "@action:button"
+msgid "Later"
+msgstr "Depois"
+
+#: app/dialogs/firstusedialog.cpp:50
+#, kde-format
+msgctxt "@action:button"
+msgid "Identities and Connection…"
+msgstr "Identidades e conexão…"
+
+#: app/dialogs/firstusedialog.cpp:94 app/dialogs/identitiesdialog.cpp:267
+#: app/dialogs/identitiesdialog.cpp:355
+#, kde-format
+msgctxt "@info"
+msgid "Could not save. The original message is in the details."
+msgstr "Não foi possível salvar. A mensagem original está nos detalhes."
+
+#: app/dialogs/historydialog.cpp:42
+#, kde-format
+msgctxt "@item file state in a commit"
+msgid "Renamed"
+msgstr "Renomeado"
+
+#: app/dialogs/historydialog.cpp:44
+#, kde-format
+msgctxt "@item file state in a commit"
+msgid "Copied"
+msgstr "Copiado"
+
+#: app/dialogs/historydialog.cpp:58
+#, kde-format
+msgctxt "@title:window repository name"
+msgid "History — %1"
+msgstr "Histórico — %1"
+
+#: app/dialogs/historydialog.cpp:59
+#, kde-format
+msgctxt "@title:window file or folder name"
+msgid "History of %1"
+msgstr "Histórico de %1"
+
+#: app/dialogs/historydialog.cpp:68
+#, kde-format
+msgctxt "@title:column"
+msgid "Author"
+msgstr "Autor"
+
+#: app/dialogs/historydialog.cpp:68
+#, kde-format
+msgctxt "@title:column"
+msgid "Date"
+msgstr "Data"
+
+#: app/dialogs/historydialog.cpp:68
+#, kde-format
+msgctxt "@title:column"
+msgid "Description"
+msgstr "Descrição"
+
+#: app/dialogs/historydialog.cpp:68
+#, kde-format
+msgctxt "@title:column number of files"
+msgid "Files"
+msgstr "Arquivos"
+
+#: app/dialogs/historydialog.cpp:78
+#, kde-format
+msgctxt "@action:button"
+msgid "Load More"
+msgstr "Carregar mais"
+
+#: app/dialogs/historydialog.cpp:93 app/dialogs/senddialog.cpp:130
+#, kde-format
+msgctxt "@title:column"
+msgid "State"
+msgstr "Estado"
+
+#: app/dialogs/historydialog.cpp:103
+#, kde-format
+msgctxt "@action:button"
+msgid "Compare"
+msgstr "Comparar"
+
+#: app/dialogs/historydialog.cpp:104
+#, kde-format
+msgctxt "@action:button"
+msgid "Restore This Version of the File…"
+msgstr "Restaurar esta versão do arquivo…"
+
+#: app/dialogs/historydialog.cpp:187
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "A merge: it joins the changes of two branches"
+msgstr "Uma mesclagem: junta as alterações de duas ramificações"
+
+#: app/dialogs/historydialog.cpp:231
+#, kde-format
+msgctxt "@info commit title, author, date, short hash"
+msgid ""
+"%1\n"
+"By %2 on %3 · %4"
+msgstr ""
+"%1\n"
+"Por %2 em %3 · %4"
+
+#: app/dialogs/historydialog.cpp:237 app/dialogs/senddialog.cpp:307
+#, kde-format
+msgctxt "@item file name, then its old name"
+msgid "%1 (renamed from %2)"
+msgstr "%1 (renomeado de %2)"
+
+#: app/dialogs/historydialog.cpp:278
+#, kde-format
+msgctxt "@info file name, commit title, date"
+msgid ""
+"Restore “%1” as it was in “%2” (%3)? Its current content, if any, goes to "
+"the Trash."
+msgstr ""
+"Restaurar “%1” como estava em “%2” (%3)? O conteúdo atual dele, se houver, "
+"vai para a Lixeira."
+
+#: app/dialogs/historydialog.cpp:283
+#, kde-format
+msgctxt "@title:window"
+msgid "Restore This Version"
+msgstr "Restaurar esta versão"
+
+#: app/dialogs/historydialog.cpp:284
+#, kde-format
+msgctxt "@action:button"
+msgid "Restore"
+msgstr "Restaurar"
+
+#: app/dialogs/historydialog.cpp:306 app/views/fileactions.cpp:244
+#, kde-format
+msgctxt "@info shell comment, keep the # at the start"
+msgid "# The current content goes to the KDE Trash first:"
+msgstr "# Antes, o conteúdo atual vai para a Lixeira do KDE:"
+
+#: app/dialogs/historydialog.cpp:332
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The current file could not be moved to the Trash, so nothing was restored."
+msgstr ""
+"Não foi possível mover o arquivo atual para a Lixeira, então nada foi "
+"restaurado."
+
+#: app/dialogs/historydialog.cpp:341
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Version restored. It shows as a pending change, which can still be discarded."
+msgstr ""
+"Versão restaurada. Ela aparece como alteração pendente e ainda pode ser "
+"descartada."
+
+#: app/dialogs/historydialog.cpp:344
+#, kde-format
+msgctxt "@info"
+msgid "The version could not be restored."
+msgstr "Não foi possível restaurar a versão."
+
+#: app/dialogs/identitiesdialog.cpp:63
+#, kde-format
+msgctxt "@title:window"
+msgid "Identities and Connection"
+msgstr "Identidades e conexão"
+
+#: app/dialogs/identitiesdialog.cpp:69
+#, kde-format
+msgctxt "@title:group"
+msgid "Your name and e-mail"
+msgstr "Seu nome e e-mail"
+
+#: app/dialogs/identitiesdialog.cpp:79
+#, kde-format
+msgctxt "@info"
+msgid ""
+"They go into every commit, and the server shows them. On GitHub, use the e-"
+"mail of your account, or the private address GitHub offers, so the commits "
+"are linked to you."
+msgstr ""
+"Eles vão em cada registro, e o servidor os mostra. No GitHub, use o e-mail "
+"da sua conta, ou o endereço privado que o GitHub oferece, para que os "
+"registros fiquem ligados a você."
+
+#: app/dialogs/identitiesdialog.cpp:85
+#, kde-format
+msgctxt "@title:group"
+msgid "Another identity for some folders"
+msgstr "Outra identidade para algumas pastas"
+
+#: app/dialogs/identitiesdialog.cpp:87
+#, kde-format
+msgctxt "@title:column"
+msgid "E-mail"
+msgstr "E-mail"
+
+#: app/dialogs/identitiesdialog.cpp:87 app/window/commandlogpanel.cpp:137
+#, kde-format
+msgctxt "@title:column"
+msgid "Folder"
+msgstr "Pasta"
+
+#: app/dialogs/identitiesdialog.cpp:87
+#, kde-format
+msgctxt "@title:column"
+msgid "Name"
+msgstr "Nome"
+
+#: app/dialogs/identitiesdialog.cpp:90
+#, kde-format
+msgctxt "@action:button"
+msgid "Add…"
+msgstr "Adicionar…"
+
+#: app/dialogs/identitiesdialog.cpp:91
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Remover"
+
+#: app/dialogs/identitiesdialog.cpp:109
+#, kde-format
+msgctxt "@info"
+msgid ""
+"For work and personal projects with different e-mails: repositories inside "
+"the folder use its identity. It is saved by Git itself, in ~/.gitconfig."
+msgstr ""
+"Para projetos de trabalho e pessoais com e-mails diferentes: os repositórios "
+"dentro da pasta usam a identidade dela. Quem grava é o próprio Git, no "
+"~/.gitconfig."
+
+#: app/dialogs/identitiesdialog.cpp:119
+#, kde-format
+msgctxt "@title:tab"
+msgid "Identity"
+msgstr "Identidade"
+
+#: app/dialogs/identitiesdialog.cpp:135
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Service:"
+msgstr "Serviço:"
+
+#: app/dialogs/identitiesdialog.cpp:143
+#, kde-format
+msgctxt "@title:tab"
+msgid "SSH Keys"
+msgstr "Chaves SSH"
+
+#: app/dialogs/identitiesdialog.cpp:157
+#, kde-format
+msgctxt "@info"
+msgid ""
+"With an https:// address, GitHub and GitLab ask for a token instead of the "
+"account's password. When Git asks, type your user name and paste the token "
+"in the password field; check “remember” to keep it in the KDE wallet. Br "
+"Waypoint never sees the token."
+msgstr ""
+"Com um endereço https://, o GitHub e o GitLab pedem um token em vez da senha "
+"da conta. Quando o Git pedir, digite seu nome de usuário e cole o token no "
+"campo de senha; marque “lembrar” para guardá-lo na carteira do KDE. O Br "
+"Waypoint nunca vê o token."
+
+#: app/dialogs/identitiesdialog.cpp:162
+#, kde-format
+msgctxt "@info"
+msgid ""
+"On GitHub, create a fine-grained token with access only to the repositories "
+"you need, the permission “Contents: Read and write” and an expiration date. "
+"When it expires, sending fails: create another one."
+msgstr ""
+"No GitHub, crie um token refinado (fine-grained), com acesso só aos "
+"repositórios necessários, a permissão “Contents: Read and write” e prazo de "
+"validade. Quando ele vencer, o envio falha: crie outro."
+
+#: app/dialogs/identitiesdialog.cpp:166
+#, kde-format
+msgctxt "@info"
+msgid ""
+"On GitLab, create a personal access token with the scope “write_repository”."
+msgstr ""
+"No GitLab, crie um token de acesso pessoal com o escopo “write_repository”."
+
+#: app/dialogs/identitiesdialog.cpp:169
+#, kde-format
+msgctxt "@title:tab"
+msgid "HTTPS"
+msgstr "HTTPS"
+
+#: app/dialogs/identitiesdialog.cpp:241
+#, kde-format
+msgctxt "@info:tooltip file path"
+msgid "Saved in %1"
+msgstr "Gravado em %1"
+
+#: app/dialogs/identitiesdialog.cpp:250
+#, kde-format
+msgctxt "@info"
+msgid "Type your name and a valid e-mail."
+msgstr "Digite seu nome e um e-mail válido."
+
+#: app/dialogs/identitiesdialog.cpp:262
+#, kde-format
+msgctxt "@info"
+msgid "Name and e-mail saved."
+msgstr "Nome e e-mail salvos."
+
+#: app/dialogs/identitiesdialog.cpp:281
+#, kde-format
+msgctxt "@title:window"
+msgid "Identity for a Folder"
+msgstr "Identidade para uma pasta"
+
+#: app/dialogs/identitiesdialog.cpp:284
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Choose the folder"
+msgstr "Escolher a pasta"
+
+#: app/dialogs/identitiesdialog.cpp:286
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose the Folder"
+msgstr "Escolher a pasta"
+
+#: app/dialogs/identitiesdialog.cpp:297
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Folder:"
+msgstr "Pasta:"
+
+#: app/dialogs/identitiesdialog.cpp:338
+#, kde-format
+msgctxt "@info folder path"
+msgid "Could not create the folder %1."
+msgstr "Não foi possível criar a pasta %1."
+
+#: app/dialogs/identitiesdialog.cpp:350
+#, kde-format
+msgctxt "@info folder path"
+msgid "Repositories inside %1 now use this identity."
+msgstr "Os repositórios dentro de %1 agora usam esta identidade."
+
+#: app/dialogs/identitiesdialog.cpp:380
+#, kde-format
+msgctxt "@info file path"
+msgid "Removed. The file %1 was kept."
+msgstr "Removida. O arquivo %1 foi mantido."
+
+#: app/dialogs/identitiesdialog.cpp:385
+#, kde-format
+msgctxt "@info"
+msgid "Could not remove. The original message is in the details."
+msgstr "Não foi possível remover. A mensagem original está nos detalhes."
+
+#: app/dialogs/identitiesdialog.cpp:400
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Connecting… On the first connection, a window asks to confirm the server's "
+"fingerprint; compare it with the service's official list before answering "
+"“yes”."
+msgstr ""
+"Conectando… Na primeira conexão, uma janela pede para confirmar a impressão "
+"digital do servidor; compare com a lista oficial do serviço antes de "
+"responder “yes”."
+
+#: app/dialogs/identitiesdialog.cpp:418
+#, kde-format
+msgctxt "@info service, user"
+msgid "%1 recognizes your key: you are %2."
+msgstr "O %1 reconhece a sua chave: você é %2."
+
+#: app/dialogs/identitiesdialog.cpp:423
+#, kde-format
+msgctxt "@info service"
+msgid ""
+"%1 did not accept any of your keys. Copy the public key and paste it on the "
+"service's keys page."
+msgstr ""
+"O %1 não aceitou nenhuma das suas chaves. Copie a chave pública e cole na "
+"página de chaves do serviço."
+
+#: app/dialogs/identitiesdialog.cpp:429
+#, kde-format
+msgctxt "@info service"
+msgid "Could not connect to %1. The original message is in the details."
+msgstr ""
+"Não foi possível conectar ao %1. A mensagem original está nos detalhes."
+
+#: app/dialogs/receivedialog.cpp:24
+#, kde-format
+msgctxt "@title:window repository name"
+msgid "Receive — %1"
+msgstr "Receber — %1"
+
+#: app/dialogs/receivedialog.cpp:35
+#, kde-format
+msgctxt "@option:radio"
+msgid "Merge the server's commits with yours (merge)"
+msgstr "Mesclar os registros do servidor com os seus (merge)"
+
+#: app/dialogs/receivedialog.cpp:36
+#, kde-format
+msgctxt "@option:radio"
+msgid "Reapply your commits on top of the server's (rebase)"
+msgstr "Reaplicar os seus registros por cima dos do servidor (rebase)"
+
+#: app/dialogs/receivedialog.cpp:37
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Keeps the history in a straight line. Your commits not sent yet get new "
+"identities."
+msgstr ""
+"Mantém o histórico em linha reta. Os seus registros ainda não enviados "
+"ganham novas identificações."
+
+#: app/dialogs/receivedialog.cpp:46
+#, kde-format
+msgctxt "@action:button pull"
+msgid "Receive"
+msgstr "Receber"
+
+#: app/dialogs/receivedialog.cpp:52 app/dialogs/senddialog.cpp:672
+#, kde-format
+msgctxt "@action:button"
+msgid "Join with the Server's Content"
+msgstr "Juntar com o conteúdo do servidor"
+
+#: app/dialogs/receivedialog.cpp:53 app/window/contextbar.cpp:56
+#, kde-format
+msgctxt "@action:button"
+msgid "Resolve Conflicts…"
+msgstr "Resolver conflitos…"
+
+#: app/dialogs/receivedialog.cpp:54 app/dialogs/senddialog.cpp:883
+#, kde-format
+msgctxt "@action:button"
+msgid "Try Again"
+msgstr "Tentar de novo"
+
+#: app/dialogs/receivedialog.cpp:55 app/dialogs/senddialog.cpp:674
+#: app/window/contextbar.cpp:77
+#, kde-format
+msgctxt "@action:button"
+msgid "Connect to a Server…"
+msgstr "Conectar a um servidor…"
+
+#: app/dialogs/receivedialog.cpp:128 app/dialogs/senddialog.cpp:62
+#: app/dialogs/senddialog.cpp:780
+#, kde-format
+msgctxt "@info:progress"
+msgid "Getting news from the server…"
+msgstr "Buscando novidades no servidor…"
+
+#: app/dialogs/senddialog.cpp:53
+#, kde-format
+msgctxt "@info:progress"
+msgid "Counting what to send…"
+msgstr "Contando o que enviar…"
+
+#: app/dialogs/senddialog.cpp:56
+#, kde-format
+msgctxt "@info:progress"
+msgid "Compressing…"
+msgstr "Compactando…"
+
+#: app/dialogs/senddialog.cpp:59 app/dialogs/senddialog.cpp:774
+#: app/dialogs/senddialog.cpp:787
+#, kde-format
+msgctxt "@info:progress"
+msgid "Sending…"
+msgstr "Enviando…"
+
+#: app/dialogs/senddialog.cpp:81
+#, kde-format
+msgctxt "@title:window repository name"
+msgid "Send — %1"
+msgstr "Enviar — %1"
+
+#: app/dialogs/senddialog.cpp:112
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Description:"
+msgstr "Descrição:"
+
+#: app/dialogs/senddialog.cpp:114
+#, kde-format
+msgctxt "@info:placeholder"
+msgid ""
+"First line: what changed, in a few words.\n"
+"Next lines: optional details."
+msgstr ""
+"Primeira linha: o que mudou, em poucas palavras.\n"
+"Linhas seguintes: detalhes opcionais."
+
+#: app/dialogs/senddialog.cpp:144
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Advanced mode: the checked files are in the staging area. Checking a file "
+"stages it (git add), unchecking unstages it (git reset); the commit takes "
+"the staging area as it is. A half-checked file also has changes that are not "
+"staged."
+msgstr ""
+"Modo avançado: os arquivos marcados estão na área de preparação (staging). "
+"Marcar um arquivo o prepara (git add), desmarcar o tira de lá (git reset); o "
+"registro leva a área de preparação como ela está. Um arquivo meio marcado "
+"tem também alterações fora da área de preparação."
+
+#: app/dialogs/senddialog.cpp:148
+#, kde-format
+msgctxt "@action:button"
+msgid "Check All"
+msgstr "Marcar todos"
+
+#: app/dialogs/senddialog.cpp:149
+#, kde-format
+msgctxt "@action:button"
+msgid "Uncheck All"
+msgstr "Desmarcar todos"
+
+#: app/dialogs/senddialog.cpp:178 app/dialogs/senddialog.cpp:191
+#, kde-format
+msgctxt "@action:button"
+msgid "Uncheck These Files"
+msgstr "Desmarcar estes arquivos"
+
+#: app/dialogs/senddialog.cpp:206
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Tell Git your name and e-mail. They go with every commit and are saved in "
+"the Git settings of this computer."
+msgstr ""
+"Informe seu nome e e-mail ao Git. Eles acompanham cada registro e ficam "
+"salvos nas configurações do Git deste computador."
+
+#: app/dialogs/senddialog.cpp:220
+#, kde-format
+msgctxt "@option:check"
+msgid "Send right after recording"
+msgstr "Enviar logo após registrar"
+
+#: app/dialogs/senddialog.cpp:223
+#, kde-format
+msgctxt "@action:button record the commit"
+msgid "Next"
+msgstr "Avançar"
+
+#: app/dialogs/senddialog.cpp:252
+#, kde-format
+msgctxt "@info"
+msgid "Reading the changes…"
+msgstr "Lendo as alterações…"
+
+#: app/dialogs/senddialog.cpp:332
+#, kde-format
+msgctxt "@action:button"
+msgid "Details (%1 file)"
+msgid_plural "Details (%1 files)"
+msgstr[0] "Detalhes (%1 arquivo)"
+msgstr[1] "Detalhes (%1 arquivos)"
+
+#: app/dialogs/senddialog.cpp:337
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Some files are in conflict. Resolve the conflicts before recording the "
+"changes."
+msgstr ""
+"Alguns arquivos estão em conflito. Resolva os conflitos antes de registrar "
+"as alterações."
+
+#: app/dialogs/senddialog.cpp:489
+#, kde-format
+msgctxt "@info list of files"
+msgid ""
+"Files over 100 MB: GitHub refuses them, and the send would fail. Uncheck "
+"them: %1"
+msgstr ""
+"Arquivos acima de 100 MB: o GitHub os recusa, e o envio falharia. Desmarque-"
+"os: %1"
+
+#: app/dialogs/senddialog.cpp:494
+#, kde-format
+msgctxt "@info list of files"
+msgid ""
+"Files over 50 MB: GitHub warns about large files. Consider unchecking them: "
+"%1"
+msgstr ""
+"Arquivos acima de 50 MB: o GitHub avisa sobre arquivos grandes. Considere "
+"desmarcá-los: %1"
+
+#: app/dialogs/senddialog.cpp:502
+#, kde-format
+msgctxt "@info list of files"
+msgid ""
+"These files look like passwords or keys: %1. Uncheck them so they are not "
+"sent; ignore them for good with .gitignore."
+msgstr ""
+"Estes arquivos parecem conter senhas ou chaves: %1. Desmarque-os para não "
+"enviá-los; para ignorá-los de vez, use o .gitignore."
+
+#: app/dialogs/senddialog.cpp:515
+#, kde-format
+msgctxt "@info"
+msgid "Title: %1 characters. A title of up to %2 is easier to read."
+msgstr "Título: %1 caracteres. Um título de até %2 é mais fácil de ler."
+
+#: app/dialogs/senddialog.cpp:516
+#, kde-format
+msgctxt "@info"
+msgid "Title: %1 of %2 suggested characters."
+msgstr "Título: %1 de %2 caracteres sugeridos."
+
+#: app/dialogs/senddialog.cpp:519
+#, kde-format
+msgctxt "@info advanced mode"
+msgid "%1 file in the staging area of %2"
+msgid_plural "%1 files in the staging area of %2"
+msgstr[0] "%1 arquivo na área de preparação, de %2"
+msgstr[1] "%1 arquivos na área de preparação, de %2"
+
+#: app/dialogs/senddialog.cpp:520
+#, kde-format
+msgctxt "@info"
+msgid "%1 file checked of %2"
+msgid_plural "%1 files checked of %2"
+msgstr[0] "%1 arquivo marcado de %2"
+msgstr[1] "%1 arquivos marcados de %2"
+
+#: app/dialogs/senddialog.cpp:552
+#, kde-format
+msgctxt "@info"
+msgid "Recording…"
+msgstr "Registrando…"
+
+#: app/dialogs/senddialog.cpp:661 app/dialogs/senddialog.cpp:728
+#: app/dialogs/senddialog.cpp:883
+#, kde-format
+msgctxt "@action:button push"
+msgid "Send"
+msgstr "Enviar"
+
+#: app/dialogs/senddialog.cpp:664
+#, kde-format
+msgctxt "@action:button"
+msgid "Send Later"
+msgstr "Enviar depois"
+
+#: app/dialogs/senddialog.cpp:665
+#, kde-format
+msgctxt "@action:button"
+msgid "Correct Description…"
+msgstr "Corrigir descrição…"
+
+#: app/dialogs/senddialog.cpp:666
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo Last Commit"
+msgstr "Desfazer último registro"
+
+#: app/dialogs/senddialog.cpp:669
+#, kde-format
+msgctxt "@action:button"
+msgid "Receive and Try Again"
+msgstr "Receber e tentar de novo"
+
+#: app/dialogs/senddialog.cpp:722
+#, kde-format
+msgctxt "@info"
+msgid "Changes recorded on your computer."
+msgstr "Alterações registradas no seu computador."
+
+#: app/dialogs/senddialog.cpp:722
+#, kde-format
+msgctxt "@info"
+msgid "There are no pending changes to record."
+msgstr "Não há alterações pendentes para registrar."
+
+#: app/dialogs/senddialog.cpp:795
+#, kde-format
+msgctxt "@info server name and address"
+msgid "Destination: server %1 (%2), branch %3."
+msgstr "Destino: servidor %1 (%2), ramificação %3."
+
+#: app/dialogs/senddialog.cpp:797
+#, kde-format
+msgctxt "@info branch name"
+msgid "The branch %1 does not exist on the server yet; it will be created."
+msgstr "A ramificação %1 ainda não existe no servidor; ela será criada."
+
+#: app/dialogs/senddialog.cpp:799
+#, kde-format
+msgctxt "@info"
+msgid "%1 commit will be sent."
+msgid_plural "%1 commits will be sent."
+msgstr[0] "%1 registro será enviado."
+msgstr[1] "%1 registros serão enviados."
+
+#: app/dialogs/senddialog.cpp:819
+#, kde-format
+msgctxt "@info list of files"
+msgid "Over 100 MB, refused by GitHub: %1."
+msgstr "Acima de 100 MB, recusados pelo GitHub: %1."
+
+#: app/dialogs/senddialog.cpp:822
+#, kde-format
+msgctxt "@info list of files"
+msgid "Over 50 MB: %1."
+msgstr "Acima de 50 MB: %1."
+
+#: app/dialogs/senddialog.cpp:825
+#, kde-format
+msgctxt "@info list of files"
+msgid "Look like passwords or keys: %1."
+msgstr "Parecem senhas ou chaves: %1."
+
+#: app/dialogs/senddialog.cpp:829
+#, kde-format
+msgctxt "@info followed by lists of files"
+msgid ""
+"The commits about to be sent include these files, even if they were removed "
+"later:\n"
+"%1"
+msgstr ""
+"Os registros que vão ser enviados incluem estes arquivos, mesmo que tenham "
+"sido removidos depois:\n"
+"%1"
+
+#: app/dialogs/senddialog.cpp:835
+#, kde-format
+msgctxt "@action:button push to the named server"
+msgid "Send to %1"
+msgstr "Enviar para %1"
+
+#: app/dialogs/senddialog.cpp:888
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Fechar"
+
+#: app/dialogs/senddialog.cpp:898
+#, kde-format
+msgctxt "@title:window"
+msgid "Correct Description"
+msgstr "Corrigir descrição"
+
+#: app/dialogs/senddialog.cpp:902
+#, kde-format
+msgctxt "@action:button"
+msgid "Correct"
+msgstr "Corrigir"
+
+#: app/dialogs/senddialog.cpp:920
+#, kde-format
+msgctxt "@info"
+msgid "Description corrected."
+msgstr "Descrição corrigida."
+
+#: app/dialogs/senddialog.cpp:944
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The last commit was undone and its changes are pending again. Uncheck the "
+"large file and record again."
+msgstr ""
+"O último registro foi desfeito e as alterações dele voltaram a ficar "
+"pendentes. Desmarque o arquivo grande e registre de novo."
+
+#: app/dialogs/senddialog.cpp:957
+#, kde-format
+msgctxt "@info:progress"
+msgid "Receiving from the server…"
+msgstr "Recebendo do servidor…"
+
+#: app/dialogs/sshkeyswidget.cpp:33
+#, kde-format
+msgctxt "@info"
+msgid ""
+"SSH is the recommended way to connect: a key on this computer, its public "
+"part pasted once on the service. The passphrase stays with the KDE wallet, "
+"never with Br Waypoint."
+msgstr ""
+"O SSH é o jeito recomendado de conectar: uma chave neste computador, com a "
+"parte pública colada uma vez no serviço. A senha da chave fica com a "
+"carteira do KDE, nunca com o Br Waypoint."
+
+#: app/dialogs/sshkeyswidget.cpp:45
+#, kde-format
+msgctxt "@title:column"
+msgid "Key"
+msgstr "Chave"
+
+#: app/dialogs/sshkeyswidget.cpp:52
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy Public Key"
+msgstr "Copiar chave pública"
+
+#: app/dialogs/sshkeyswidget.cpp:53
+#, kde-format
+msgctxt "@action:button"
+msgid "Open the Service's Keys Page"
+msgstr "Abrir a página de chaves do serviço"
+
+#: app/dialogs/sshkeyswidget.cpp:54
+#, kde-format
+msgctxt "@action:button"
+msgid "Generate New Key…"
+msgstr "Gerar chave nova…"
+
+#: app/dialogs/sshkeyswidget.cpp:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Recreate Public Key"
+msgstr "Recriar chave pública"
+
+#: app/dialogs/sshkeyswidget.cpp:56
+#, kde-format
+msgctxt "@action:button"
+msgid "Fix Permissions"
+msgstr "Corrigir permissões"
+
+#: app/dialogs/sshkeyswidget.cpp:90
+#, kde-format
+msgctxt "@action:button"
+msgid "Open GitLab's Keys Page"
+msgstr "Abrir a página de chaves do GitLab"
+
+#: app/dialogs/sshkeyswidget.cpp:91
+#, kde-format
+msgctxt "@action:button"
+msgid "Open GitHub's Keys Page"
+msgstr "Abrir a página de chaves do GitHub"
+
+#: app/dialogs/sshkeyswidget.cpp:103
+#, kde-format
+msgctxt "@item key situation"
+msgid "Other users can read it: fix the permissions"
+msgstr "Outros usuários podem lê-la: corrija as permissões"
+
+#: app/dialogs/sshkeyswidget.cpp:105
+#, kde-format
+msgctxt "@item key situation"
+msgid "Public key missing"
+msgstr "Falta a chave pública"
+
+#: app/dialogs/sshkeyswidget.cpp:107
+#, kde-format
+msgctxt "@item key situation"
+msgid "Public key only"
+msgstr "Só a chave pública"
+
+#: app/dialogs/sshkeyswidget.cpp:109
+#, kde-format
+msgctxt "@item key situation"
+msgid "Ready"
+msgstr "Pronta"
+
+#: app/dialogs/sshkeyswidget.cpp:121
+#, kde-format
+msgctxt "@info"
+msgid "There is no SSH key on this computer yet. Generate one."
+msgstr "Ainda não há chave SSH neste computador. Gere uma."
+
+#: app/dialogs/sshkeyswidget.cpp:169
+#, kde-format
+msgctxt "@info"
+msgid "Public key copied. Paste it on the service's keys page."
+msgstr "Chave pública copiada. Cole na página de chaves do serviço."
+
+#: app/dialogs/sshkeyswidget.cpp:182
+#, kde-format
+msgctxt "@title:window"
+msgid "New SSH Key"
+msgstr "Nova chave SSH"
+
+#: app/dialogs/sshkeyswidget.cpp:183
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Your e-mail, to name the key:"
+msgstr "Seu e-mail, para identificar a chave:"
+
+#: app/dialogs/sshkeyswidget.cpp:194
+#, kde-format
+msgctxt "@title:window"
+msgid "Passphrase of the New Key"
+msgstr "Senha da chave nova"
+
+#: app/dialogs/sshkeyswidget.cpp:196
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Choose a passphrase to protect the key. It is asked once per session and can "
+"be remembered by the KDE wallet. Leave it empty for a key without a "
+"passphrase."
+msgstr ""
+"Escolha uma senha para proteger a chave. Ela é pedida uma vez por sessão e "
+"pode ser lembrada pela carteira do KDE. Deixe em branco para uma chave sem "
+"senha."
+
+#: app/dialogs/sshkeyswidget.cpp:216
+#, kde-format
+msgctxt "@info"
+msgid ""
+"New key created. Copy its public part and paste it on the service's keys "
+"page."
+msgstr ""
+"Chave nova criada. Copie a parte pública e cole na página de chaves do "
+"serviço."
+
+#: app/dialogs/sshkeyswidget.cpp:219
+#, kde-format
+msgctxt "@info"
+msgid "The key could not be created: %1"
+msgstr "Não foi possível criar a chave: %1"
+
+#: app/dialogs/sshkeyswidget.cpp:242
+#, kde-format
+msgctxt "@info"
+msgid "Public key recreated."
+msgstr "Chave pública recriada."
+
+#: app/dialogs/sshkeyswidget.cpp:245
+#, kde-format
+msgctxt "@info"
+msgid "The public key could not be recreated."
+msgstr "Não foi possível recriar a chave pública."
+
+#: app/dialogs/sshkeyswidget.cpp:255
+#, kde-format
+msgctxt "@info"
+msgid "Permissions fixed: only you can read the key now."
+msgstr "Permissões corrigidas: agora só você pode ler a chave."
+
+#: app/dialogs/sshkeyswidget.cpp:257
+#, kde-format
+msgctxt "@info"
+msgid "The permissions could not be changed."
+msgstr "Não foi possível mudar as permissões."
+
+#: app/dialogs/undocommit.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "There is no commit to undo in this repository."
+msgstr "Não há registro para desfazer neste repositório."
+
+#: app/dialogs/undocommit.cpp:44
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The last commit is already on the server, so it can no longer be undone here."
+msgstr ""
+"O último registro já está no servidor, então não pode mais ser desfeito aqui."
+
+#: app/dialogs/undocommit.cpp:45 app/dialogs/undocommit.cpp:54
+#, kde-format
+msgctxt "@title:window"
+msgid "Undo Last Commit"
+msgstr "Desfazer último registro"
+
+#: app/dialogs/undocommit.cpp:52
+#, kde-format
+msgctxt "@info commit title"
+msgid ""
+"Undo the last commit, “%1”? Its changes go back to pending; nothing is "
+"deleted."
+msgstr ""
+"Desfazer o último registro, “%1”? As alterações dele voltam a ficar "
+"pendentes; nada é apagado."
+
+#: app/dialogs/undocommit.cpp:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo Commit"
+msgstr "Desfazer registro"
+
+#: app/i18n/languagedialog.cpp:24
+#, kde-format
+msgctxt "@title:window"
+msgid "Application Language"
+msgstr "Idioma do aplicativo"
+
+#: app/i18n/languagedialog.cpp:38
+#, kde-format
+msgctxt "@item:inlistbox language"
+msgid "System default"
+msgstr "Padrão do sistema"
+
+#: app/i18n/languagedialog.cpp:59
+#, kde-format
+msgctxt "@info"
+msgid "A translation file could not be loaded and was ignored: %2"
+msgid_plural "%1 translation files could not be loaded and were ignored: %2"
+msgstr[0] "Um arquivo de tradução não pôde ser carregado e foi ignorado: %2"
+msgstr[1] ""
+"%1 arquivos de tradução não puderam ser carregados e foram ignorados: %2"
+
+#: app/i18n/languagedialog.cpp:68
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Language:"
+msgstr "Idioma:"
+
+#: app/i18n/languagedialog.cpp:71
+#, kde-format
+msgctxt "@info"
+msgid "The new language takes effect the next time Br Waypoint starts."
+msgstr ""
+"O novo idioma passa a valer na próxima vez que o Br Waypoint for aberto."
+
+#: app/main.cpp:37
+#, kde-format
+msgctxt "@info application description"
+msgid "Client for Git"
+msgstr "Cliente para Git"
+
+#: app/main.cpp:50
+#, kde-format
+msgctxt "@info:shell"
+msgid "Folder to open."
+msgstr "Pasta a abrir."
+
+#: app/main.cpp:52
+#, kde-format
+msgctxt "@info:shell"
+msgid "Open the Send dialog for the repository of the path."
+msgstr "Abre o diálogo Enviar para o repositório do caminho."
+
+#: app/sidebar/repositorypanel.cpp:95
+#, kde-format
+msgctxt "@title side panel section"
+msgid "Repositories"
+msgstr "Repositórios"
+
+#: app/sidebar/repositorypanel.cpp:102
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Check the listed repositories for pending changes and commits not sent"
+msgstr ""
+"Verificar se os repositórios da lista têm alterações pendentes ou registros "
+"não enviados"
+
+#: app/sidebar/repositorypanel.cpp:120
+#, kde-format
+msgctxt "@action:button"
+msgid "Find Repositories in a Folder…"
+msgstr "Procurar repositórios em uma pasta…"
+
+#: app/sidebar/repositorypanel.cpp:156
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Folder not found"
+msgstr "Pasta não encontrada"
+
+#: app/sidebar/repositorypanel.cpp:158 app/sidebar/repositorypanel.cpp:190
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Has pending changes or commits not sent"
+msgstr "Tem alterações pendentes ou registros não enviados"
+
+#: app/sidebar/repositorypanel.cpp:165
+#, kde-format
+msgctxt "@title group of repositories"
+msgid "Pinned"
+msgstr "Fixados"
+
+#: app/sidebar/repositorypanel.cpp:166
+#, kde-format
+msgctxt "@title group of repositories"
+msgid "Recent"
+msgstr "Recentes"
+
+#: app/sidebar/repositorypanel.cpp:214
+#, kde-format
+msgctxt "@info"
+msgid "The folder %1 does not exist anymore. Remove it from the list?"
+msgstr "A pasta %1 não existe mais. Removê-la da lista?"
+
+#: app/sidebar/repositorypanel.cpp:215
+#, kde-format
+msgctxt "@title:window"
+msgid "Folder Not Found"
+msgstr "Pasta não encontrada"
+
+#: app/sidebar/repositorypanel.cpp:216
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove from List"
+msgstr "Remover da lista"
+
+#: app/sidebar/repositorypanel.cpp:233
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open in New Tab"
+msgstr "Abrir em nova aba"
+
+#: app/sidebar/repositorypanel.cpp:235
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Unpin"
+msgstr "Desafixar"
+
+#: app/sidebar/repositorypanel.cpp:236
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Pin"
+msgstr "Fixar"
+
+#: app/sidebar/repositorypanel.cpp:237
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove from List"
+msgstr "Remover da lista"
+
+#: app/sidebar/repositoryscandialog.cpp:59
+#, kde-format
+msgctxt "@title:window"
+msgid "Find Repositories"
+msgstr "Procurar repositórios"
+
+#: app/sidebar/repositoryscandialog.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "How many levels of folders below the chosen one are searched"
+msgstr "Quantos níveis de pastas abaixo da escolhida são verificados"
+
+#: app/sidebar/repositoryscandialog.cpp:69
+#, kde-format
+msgctxt "@action:button"
+msgid "Find"
+msgstr "Procurar"
+
+#: app/sidebar/repositoryscandialog.cpp:73
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Folder:"
+msgstr "Pasta:"
+
+#: app/sidebar/repositoryscandialog.cpp:74
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Depth:"
+msgstr "Profundidade:"
+
+#: app/sidebar/repositoryscandialog.cpp:85
+#, kde-format
+msgctxt "@action:button"
+msgid "Pin Checked"
+msgstr "Fixar os marcados"
+
+#: app/sidebar/repositoryscandialog.cpp:127
+#, kde-format
+msgctxt "@info"
+msgid "Searching…"
+msgstr "Procurando…"
+
+#: app/sidebar/repositoryscandialog.cpp:151
+#, kde-format
+msgctxt "@info"
+msgid "No repositories found in this folder."
+msgstr "Nenhum repositório encontrado nesta pasta."
+
+#: app/sidebar/repositoryscandialog.cpp:154
+#, kde-format
+msgctxt "@info"
+msgid "%1 repository found. The checked ones will be pinned."
+msgid_plural "%1 repositories found. The checked ones will be pinned."
+msgstr[0] "%1 repositório encontrado. Se estiver marcado, será fixado."
+msgstr[1] "%1 repositórios encontrados. Os marcados serão fixados."
+
+#: app/sidebar/repositoryscandialog.cpp:159
+#, kde-format
+msgctxt "@item folder path, then a note"
+msgid "%1 (already pinned)"
+msgstr "%1 (já fixado)"
+
+#: app/theme/statecolors.cpp:32
+#, kde-format
+msgctxt "@item one-letter marker for a new file"
+msgid "N"
+msgstr "N"
+
+#: app/theme/statecolors.cpp:34
+#, kde-format
+msgctxt "@item one-letter marker for a modified file"
+msgid "M"
+msgstr "A"
+
+#: app/theme/statecolors.cpp:36
+#, kde-format
+msgctxt "@item one-letter marker for a removed file"
+msgid "D"
+msgstr "R"
+
+#: app/theme/statecolors.cpp:38
+#, kde-format
+msgctxt "@item one-letter marker for a file in conflict"
+msgid "C"
+msgstr "C"
+
+#: app/theme/statecolors.cpp:40
+#, kde-format
+msgctxt "@item one-letter marker for an ignored file"
+msgid "I"
+msgstr "I"
+
+#: app/theme/statecolors.cpp:49
+#, kde-format
+msgctxt "@item file state"
+msgid "New"
+msgstr "Novo"
+
+#: app/theme/statecolors.cpp:51
+#, kde-format
+msgctxt "@item file state"
+msgid "Modified"
+msgstr "Alterado"
+
+#: app/theme/statecolors.cpp:53
+#, kde-format
+msgctxt "@item file state"
+msgid "Removed"
+msgstr "Removido"
+
+#: app/theme/statecolors.cpp:55
+#, kde-format
+msgctxt "@item file state"
+msgid "In conflict"
+msgstr "Em conflito"
+
+#: app/theme/statecolors.cpp:57
+#, kde-format
+msgctxt "@item file state"
+msgid "Ignored"
+msgstr "Ignorado"
+
+#: app/views/fileactions.cpp:78
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Terminal Here"
+msgstr "Abrir terminal aqui"
+
+#: app/views/fileactions.cpp:98
+#, kde-format
+msgctxt "@title:menu"
+msgid "Git"
+msgstr "Git"
+
+#: app/views/fileactions.cpp:102
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Compare with the Previous Version"
+msgstr "Comparar com a versão anterior"
+
+#: app/views/fileactions.cpp:110
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "History of This File"
+msgstr "Histórico deste arquivo"
+
+#: app/views/fileactions.cpp:110
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "History of This Folder"
+msgstr "Histórico desta pasta"
+
+#: app/views/fileactions.cpp:116
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Restore a Previous Version…"
+msgstr "Restaurar uma versão anterior…"
+
+#: app/views/fileactions.cpp:123
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Discard Changes…"
+msgstr "Descartar alterações…"
+
+#: app/views/fileactions.cpp:131
+#, kde-format
+msgctxt "@action:inmenu advanced mode"
+msgid "Stage (git add)"
+msgstr "Preparar (git add)"
+
+#: app/views/fileactions.cpp:136
+#, kde-format
+msgctxt "@action:inmenu advanced mode"
+msgid "Unstage (git reset)"
+msgstr "Despreparar (git reset)"
+
+#: app/views/fileactions.cpp:144
+#, kde-format
+msgctxt "@title:menu"
+msgid "Ignore"
+msgstr "Ignorar"
+
+#: app/views/fileactions.cpp:146
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "This File"
+msgstr "Este arquivo"
+
+#: app/views/fileactions.cpp:146
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "This Folder"
+msgstr "Esta pasta"
+
+#: app/views/fileactions.cpp:152
+#, kde-format
+msgctxt "@action:inmenu pattern such as *.log"
+msgid "All Files Like %1"
+msgstr "Todos os arquivos %1"
+
+#: app/views/fileactions.cpp:160
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Keep This Folder in the Repository"
+msgstr "Manter esta pasta no repositório"
+
+#: app/views/fileactions.cpp:161
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Creates an empty .gitkeep file in it, so the folder is sent"
+msgstr "Cria nela um arquivo .gitkeep vazio, para que a pasta seja enviada"
+
+#: app/views/fileactions.cpp:192
+#, kde-format
+msgctxt "@info"
+msgid "The comparison could not be opened."
+msgstr "Não foi possível abrir a comparação."
+
+#: app/views/fileactions.cpp:211
+#, kde-format
+msgctxt "@info file or folder name"
+msgid ""
+"Discard the changes of “%1”? The current content goes to the Trash, from "
+"where it can be recovered, and the files go back to how they were in the "
+"last commit."
+msgstr ""
+"Descartar as alterações de “%1”? O conteúdo atual vai para a Lixeira, de "
+"onde pode ser recuperado, e os arquivos voltam a ser como no último registro."
+
+#: app/views/fileactions.cpp:214
+#, kde-format
+msgctxt "@title:window"
+msgid "Discard Changes"
+msgstr "Descartar alterações"
+
+#: app/views/fileactions.cpp:215
+#, kde-format
+msgctxt "@action:button"
+msgid "Discard"
+msgstr "Descartar"
+
+#: app/views/fileactions.cpp:230 app/window/contextbar.cpp:150
+#, kde-format
+msgctxt "@info"
+msgid "Could not read the state of the files."
+msgstr "Não foi possível ler o estado dos arquivos."
+
+#: app/views/fileactions.cpp:236
+#, kde-format
+msgctxt "@info"
+msgid "There is nothing to discard here."
+msgstr "Não há nada para descartar aqui."
+
+#: app/views/fileactions.cpp:237
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Files in conflict are resolved in the conflicts screen, not discarded here."
+msgstr ""
+"Arquivos em conflito são resolvidos na tela de conflitos, não descartados "
+"aqui."
+
+#: app/views/fileactions.cpp:270
+#, kde-format
+msgctxt "@info"
+msgid "The files could not be moved to the Trash, so nothing was discarded."
+msgstr ""
+"Não foi possível mover os arquivos para a Lixeira, então nada foi descartado."
+
+#: app/views/fileactions.cpp:275 app/views/fileactions.cpp:282
+#, kde-format
+msgctxt "@info"
+msgid "Changes discarded. The previous content is in the Trash."
+msgstr "Alterações descartadas. O conteúdo anterior está na Lixeira."
+
+#: app/views/fileactions.cpp:285
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The files went to the Trash, but git could not bring back the recorded "
+"version."
+msgstr ""
+"Os arquivos foram para a Lixeira, mas o Git não conseguiu trazer de volta a "
+"versão registrada."
+
+#: app/views/fileactions.cpp:306
+#, kde-format
+msgctxt "@info file name"
+msgid "%1 is in the staging area."
+msgstr "%1 está na área de preparação."
+
+#: app/views/fileactions.cpp:306
+#, kde-format
+msgctxt "@info file name"
+msgid "%1 left the staging area."
+msgstr "%1 saiu da área de preparação."
+
+#: app/views/fileactions.cpp:308
+#, kde-format
+msgctxt "@info"
+msgid "Git could not change the staging area."
+msgstr "O Git não conseguiu mudar a área de preparação."
+
+#: app/views/fileactions.cpp:332
+#, kde-format
+msgctxt "@info file or folder name"
+msgid ""
+"Git already keeps “%1”, and ignoring only works for new files. Also stop "
+"keeping it in the repository? It stays on your computer; the next send "
+"removes it from the server."
+msgstr ""
+"O Git já guarda “%1”, e ignorar só vale para arquivos novos. Também deixar "
+"de guardá-lo no repositório? Ele continua no seu computador; o próximo envio "
+"o tira do servidor."
+
+#: app/views/fileactions.cpp:335
+#, kde-format
+msgctxt "@title:window"
+msgid "Ignore"
+msgstr "Ignorar"
+
+#: app/views/fileactions.cpp:336
+#, kde-format
+msgctxt "@action:button"
+msgid "Stop Keeping It"
+msgstr "Deixar de guardar"
+
+#: app/views/fileactions.cpp:337
+#, kde-format
+msgctxt "@action:button"
+msgid "Only Ignore"
+msgstr "Só ignorar"
+
+#: app/views/fileactions.cpp:356
+#, kde-format
+msgctxt "@info"
+msgid "This name cannot be written in a .gitignore file."
+msgstr "Este nome não pode ser escrito num arquivo .gitignore."
+
+#: app/views/fileactions.cpp:361
+#, kde-format
+msgctxt "@info"
+msgid "The .gitignore file could not be changed."
+msgstr "Não foi possível alterar o arquivo .gitignore."
+
+#: app/views/fileactions.cpp:366 app/views/fileactions.cpp:373
+#, kde-format
+msgctxt "@info pattern"
+msgid "Added %1 to .gitignore."
+msgstr "%1 acrescentado ao .gitignore."
+
+#: app/views/fileactions.cpp:375
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The .gitignore file was changed, but git could not stop keeping the file."
+msgstr ""
+"O arquivo .gitignore foi alterado, mas o Git não conseguiu deixar de guardar "
+"o arquivo."
+
+#: app/views/fileactions.cpp:385
+#, kde-format
+msgctxt "@info"
+msgid "The .gitkeep file could not be created."
+msgstr "Não foi possível criar o arquivo .gitkeep."
+
+#: app/views/fileactions.cpp:390
+#, kde-format
+msgctxt "@info"
+msgid "The folder now has a .gitkeep file and will be sent."
+msgstr "A pasta agora tem um arquivo .gitkeep e será enviada."
+
+#: app/views/filestatedelegate.cpp:102
+#, kde-format
+msgctxt "@info:tooltip state of a folder"
+msgid "Contains pending changes"
+msgstr "Contém alterações pendentes"
+
+#: app/views/filestatedelegate.cpp:105
+#, kde-format
+msgctxt "@info:tooltip state of a folder"
+msgid "Not sent (empty folder)"
+msgstr "Não é enviada (pasta vazia)"
+
+#: app/views/filestatedelegate.cpp:137
+#, kde-format
+msgctxt "@info:tooltip file name, then its Git state"
+msgid "%1 — %2"
+msgstr "%1 — %2"
+
+#: app/views/folderview.cpp:264
+#, kde-format
+msgctxt "@info folder path"
+msgid ""
+"%1 is the home folder, the root or a system folder. A repository here shows, "
+"and offers to send, every file under it. Initialize it anyway?"
+msgstr ""
+"%1 é a pasta pessoal, a raiz ou uma pasta do sistema. Um repositório aqui "
+"mostra, e oferece para envio, todos os arquivos embaixo dela. Iniciar mesmo "
+"assim?"
+
+#: app/views/folderview.cpp:267 app/views/folderview.cpp:282
+#: app/views/folderview.cpp:287 app/views/folderview.cpp:296
+#, kde-format
+msgctxt "@title:window"
+msgid "Initialize Repository Here"
+msgstr "Iniciar repositório aqui"
+
+#: app/views/folderview.cpp:268 app/views/folderview.cpp:297
+#, kde-format
+msgctxt "@action:button"
+msgid "Initialize Anyway"
+msgstr "Iniciar mesmo assim"
+
+#: app/views/folderview.cpp:279
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A repository cannot be started in the home folder, in the root of the system "
+"or in a system folder: it would show, and offer to send, every file under "
+"it. Create a folder for the project and start the repository there."
+msgstr ""
+"Não é possível iniciar um repositório na pasta pessoal, na raiz do sistema "
+"ou numa pasta do sistema: ele passaria a mostrar, e a oferecer para envio, "
+"todos os arquivos embaixo dela. Crie uma pasta para o projeto e inicie o "
+"repositório nela."
+
+#: app/views/folderview.cpp:287
+#, kde-format
+msgctxt "@info"
+msgid "This folder is already a repository."
+msgstr "Esta pasta já é um repositório."
+
+#: app/views/folderview.cpp:293
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This folder is inside the repository %1. A new repository here is nested in "
+"it: its files are no longer seen by the outer repository."
+msgstr ""
+"Esta pasta está dentro do repositório %1. Um repositório novo aqui fica "
+"aninhado nele: os arquivos dele deixam de ser vistos pelo repositório de "
+"fora."
+
+#: app/views/folderview.cpp:329
+#, kde-format
+msgctxt "@info repository path, filter names"
+msgid ""
+"Trusting the filters of %1 lets programs configured by the repository (%2) "
+"run every time Br Waypoint reads the state of its files, even without a "
+"click. Only trust filters you set up yourself, such as git-crypt or Git LFS, "
+"in repositories from a source you know."
+msgstr "Confiar nos filtros de %1 permite que programas configurados pelo repositório (%2) rodem toda vez que o Br Waypoint lê o estado dos arquivos dele, mesmo sem um clique. Só confie em filtros que você mesmo configurou, como git-crypt ou Git LFS, em repositórios de uma fonte que você conhece."
+
+#: app/views/folderview.cpp:334
+#, kde-format
+msgctxt "@title:window"
+msgid "Trust the Filters of This Repository?"
+msgstr "Confiar nos filtros deste repositório?"
+
+#: app/views/folderview.cpp:335
+#, kde-format
+msgctxt "@action:button"
+msgid "Trust the Filters"
+msgstr "Confiar nos filtros"
+
+#: app/views/folderview.cpp:376
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Trusting a repository allows its configuration to run programs on this "
+"computer. Only trust repositories from a source you know.\n"
+"\n"
+"Trust %1?"
+msgstr ""
+"Confiar num repositório permite que a configuração dele execute programas "
+"neste computador. Só confie em repositórios de origem conhecida.\n"
+"\n"
+"Confiar em %1?"
+
+#: app/views/folderview.cpp:381
+#, kde-format
+msgctxt "@title:window"
+msgid "Trust This Repository?"
+msgstr "Confiar neste repositório?"
+
+#: app/views/folderview.cpp:382
+#, kde-format
+msgctxt "@action:button"
+msgid "Trust"
+msgstr "Confiar"
+
+#: app/views/folderview.cpp:395
+#, kde-format
+msgctxt "@info"
+msgid "The repository could not be trusted."
+msgstr "Não foi possível confiar no repositório."
+
+#: app/window/advancedmode.cpp:58
+#, kde-format
+msgctxt "@action text of the app, then Git's own term in parentheses"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: app/window/commandlogpanel.cpp:65
+#, kde-format
+msgctxt "@item command result"
+msgid "canceled"
+msgstr "cancelado"
+
+#: app/window/commandlogpanel.cpp:68
+#, kde-format
+msgctxt "@item command result"
+msgid "did not start"
+msgstr "não iniciou"
+
+#: app/window/commandlogpanel.cpp:135
+#, kde-format
+msgctxt "@title:column"
+msgid "Time"
+msgstr "Hora"
+
+#: app/window/commandlogpanel.cpp:139
+#, kde-format
+msgctxt "@title:column"
+msgid "Command"
+msgstr "Comando"
+
+#: app/window/commandlogpanel.cpp:141
+#, kde-format
+msgctxt "@title:column exit code of a command"
+msgid "Result"
+msgstr "Resultado"
+
+#: app/window/commandlogpanel.cpp:199
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Select a command to see its whole output."
+msgstr "Selecione um comando para ver a saída completa."
+
+#: app/window/commandlogpanel.cpp:207
+#, kde-format
+msgctxt "@option:check"
+msgid "Also the automatic commands"
+msgstr "Também os comandos automáticos"
+
+#: app/window/commandlogpanel.cpp:208
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Commands that Br Waypoint runs on its own, such as reading the state of the "
+"files"
+msgstr ""
+"Comandos que o Br Waypoint executa sozinho, como ler o estado dos arquivos"
+
+#: app/window/commandlogpanel.cpp:210
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy Command"
+msgstr "Copiar comando"
+
+#: app/window/commandlogpanel.cpp:219
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear"
+msgstr "Limpar"
+
+#: app/window/commandlogpanel.cpp:283
+#, kde-format
+msgctxt "@action:button"
+msgid "Command Log"
+msgstr "Registro de comandos"
+
+#: app/window/commandlogpanel.cpp:284
+#, kde-format
+msgctxt "@action:button"
+msgid "Command Log (%1 command)"
+msgid_plural "Command Log (%1 commands)"
+msgstr[0] "Registro de comandos (%1 comando)"
+msgstr[1] "Registro de comandos (%1 comandos)"
+
+#: app/window/commandlogpanel.cpp:314
+#, kde-format
+msgctxt "@info command as really run, with safety options"
+msgid "Run as: %1"
+msgstr "Executado como: %1"
+
+#: app/window/commandlogpanel.cpp:317
+#, kde-format
+msgctxt "@info"
+msgid "Folder: %1"
+msgstr "Pasta: %1"
+
+#: app/window/commandlogpanel.cpp:320
+#, kde-format
+msgctxt "@info"
+msgid "Standard input: %1 byte"
+msgid_plural "Standard input: %1 bytes"
+msgstr[0] "Entrada padrão: %1 byte"
+msgstr[1] "Entrada padrão: %1 bytes"
+
+#: app/window/commandlogpanel.cpp:322
+#, kde-format
+msgctxt "@info"
+msgid "Exit code: %1"
+msgstr "Código de saída: %1"
+
+#: app/window/contextbar.cpp:50
+#, kde-format
+msgctxt "@action:button"
+msgid "Trust This Repository…"
+msgstr "Confiar neste repositório…"
+
+#: app/window/contextbar.cpp:54
+#, kde-format
+msgctxt "@action:button"
+msgid "Trust These Filters…"
+msgstr "Confiar nestes filtros…"
+
+#: app/window/contextbar.cpp:75
+#, kde-format
+msgctxt "@action:button"
+msgid "Initialize Repository Here"
+msgstr "Iniciar repositório aqui"
+
+#: app/window/contextbar.cpp:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Clone Here…"
+msgstr "Clonar aqui…"
+
+#: app/window/contextbar.cpp:114 app/window/mainwindow.cpp:379
+#, kde-format
+msgctxt "@info"
+msgid "This folder is not in a repository."
+msgstr "Esta pasta não está em um repositório."
+
+#: app/window/contextbar.cpp:121
+#, kde-format
+msgctxt "@info branch name while it is being read"
+msgid "…"
+msgstr "…"
+
+#: app/window/contextbar.cpp:123
+#, kde-format
+msgctxt "@info branch name when HEAD is detached"
+msgid "none — showing a specific commit"
+msgstr "nenhuma — mostrando um registro específico"
+
+#: app/window/contextbar.cpp:125
+#, kde-format
+msgctxt "@info branch name, then a note"
+msgid "%1 (no commits yet)"
+msgstr "%1 (ainda sem registros)"
+
+#: app/window/contextbar.cpp:130
+#, kde-format
+msgctxt "@info branch name during a rebase"
+msgid "reapplying your commits (rebase)"
+msgstr "reaplicando seus registros (rebase)"
+
+#: app/window/contextbar.cpp:133
+#, kde-format
+msgctxt ""
+"@info advanced mode: repository name, then branch name; translations may add "
+"Git's term, as in Branch (branch)"
+msgid "Repository: %1 · Branch: %2"
+msgstr "Repositório: %1 · Ramificação (branch): %2"
+
+#: app/window/contextbar.cpp:136
+#, kde-format
+msgctxt "@info repository name, then branch name"
+msgid "Repository: %1 · Branch: %2"
+msgstr "Repositório: %1 · Ramificação: %2"
+
+#: app/window/contextbar.cpp:142
+#, kde-format
+msgctxt "@info"
+msgid "Submodule of %1"
+msgstr "Submódulo de %1"
+
+#: app/window/contextbar.cpp:144
+#, kde-format
+msgctxt "@info"
+msgid "Inside the repository %1"
+msgstr "Dentro do repositório %1"
+
+#: app/window/contextbar.cpp:147
+#, kde-format
+msgctxt "@info"
+msgid "Additional worktree"
+msgstr "Árvore de trabalho adicional (worktree)"
+
+#: app/window/contextbar.cpp:152
+#, kde-format
+msgctxt "@info"
+msgid "No pending changes"
+msgstr "Nenhuma alteração pendente"
+
+#: app/window/contextbar.cpp:153
+#, kde-format
+msgctxt "@info"
+msgid "%1 pending change"
+msgid_plural "%1 pending changes"
+msgstr[0] "%1 alteração pendente"
+msgstr[1] "%1 alterações pendentes"
+
+#: app/window/contextbar.cpp:155
+#, kde-format
+msgctxt "@info"
+msgid "%1 commit not sent"
+msgid_plural "%1 commits not sent"
+msgstr[0] "%1 registro não enviado"
+msgstr[1] "%1 registros não enviados"
+
+#: app/window/contextbar.cpp:158
+#, kde-format
+msgctxt "@info"
+msgid "Not connected to a server"
+msgstr "Sem servidor"
+
+#: app/window/contextbar.cpp:161
+#, kde-format
+msgctxt "@info"
+msgid "Own filters trusted"
+msgstr "Filtros próprios confiáveis"
+
+#: app/window/contextbar.cpp:164
+#, kde-format
+msgctxt "@info advanced mode: the branch on the server, such as origin/main"
+msgid "Upstream: %1"
+msgstr "Ramificação no servidor (upstream): %1"
+
+#: app/window/contextbar.cpp:173
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A rebase is in progress in this repository: your commits are being reapplied "
+"on top of the server's. Resolve the conflicts and continue, or cancel it."
+msgstr ""
+"Há um rebase em andamento neste repositório: seus registros estão sendo "
+"reaplicados por cima dos do servidor. Resolva os conflitos e continue, ou "
+"cancele."
+
+#: app/window/contextbar.cpp:178
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A merge is in progress in this repository. Finish or cancel it before "
+"recording changes."
+msgstr ""
+"Há uma mesclagem em andamento neste repositório. Termine-a ou cancele-a "
+"antes de registrar alterações."
+
+#: app/window/contextbar.cpp:186
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This folder is ignored by the repository (.gitignore): its files are not "
+"sent."
+msgstr ""
+"Esta pasta é ignorada pelo repositório (.gitignore): os arquivos dela não "
+"são enviados."
+
+#: app/window/contextbar.cpp:191
+#, kde-format
+msgctxt "@info filter names"
+msgid ""
+"This repository has filters of its own (%1), such as git-crypt or Git LFS. "
+"For safety, Br Waypoint does not run them when it reads the state of the "
+"files by itself, so files that use them may show as changed when they are "
+"not."
+msgstr "Este repositório tem filtros próprios (%1), como git-crypt ou Git LFS. Por segurança, o Br Waypoint não os executa quando lê sozinho o estado dos arquivos, então arquivos que os usam podem aparecer como alterados sem estar."
+
+#: app/window/contextbar.cpp:201
+#, kde-format
+msgctxt "@info"
+msgid "Bare repository"
+msgstr "Repositório sem pasta de trabalho (bare)"
+
+#: app/window/contextbar.cpp:204
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This is a bare repository: it only keeps the history and has no working "
+"folder, so it cannot be browsed as one. Clone it to work on its files."
+msgstr ""
+"Este é um repositório sem pasta de trabalho (bare): ele só guarda o "
+"histórico e não pode ser navegado como pasta. Clone-o para trabalhar nos "
+"arquivos."
+
+#: app/window/contextbar.cpp:210
+#, kde-format
+msgctxt "@info"
+msgid "Internal folder of Git"
+msgstr "Pasta interna do Git"
+
+#: app/window/contextbar.cpp:213
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This is the internal folder of a repository (.git), where Git keeps the "
+"history. Changing files here can damage the repository."
+msgstr ""
+"Esta é a pasta interna de um repositório (.git), onde o Git guarda o "
+"histórico. Alterar arquivos aqui pode danificar o repositório."
+
+#: app/window/contextbar.cpp:219
+#, kde-format
+msgctxt "@info"
+msgid "Repository of another user"
+msgstr "Repositório de outro usuário"
+
+#: app/window/contextbar.cpp:223
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Git refuses to work with this repository because it belongs to another user. "
+"This is common on USB drives formatted as NTFS or exFAT and in other users' "
+"folders."
+msgstr ""
+"O Git se recusa a trabalhar com este repositório porque ele pertence a outro "
+"usuário. Isso é comum em pendrives formatados como NTFS ou exFAT e em pastas "
+"de outros usuários."
+
+#: app/window/contextbar.cpp:231
+#, kde-format
+msgctxt "@info"
+msgid "Git functions are not available."
+msgstr "As funções do Git não estão disponíveis."
+
+#: app/window/contextbar.cpp:235
+#, kde-format
+msgctxt "@info"
+msgid "Could not read the repository of this folder."
+msgstr "Não foi possível ler o repositório desta pasta."
+
+#: app/window/mainwindow.cpp:234 app/window/mainwindow.cpp:580
+#, kde-format
+msgctxt "@action push"
+msgid "&Send…"
+msgstr "&Enviar…"
+
+#: app/window/mainwindow.cpp:234 app/window/mainwindow.cpp:581
+#, kde-format
+msgctxt "@action:intoolbar push"
+msgid "Send"
+msgstr "Enviar"
+
+#: app/window/mainwindow.cpp:235 app/window/mainwindow.cpp:586
+#, kde-format
+msgctxt "@action pull"
+msgid "&Receive…"
+msgstr "&Receber…"
+
+#: app/window/mainwindow.cpp:235 app/window/mainwindow.cpp:587
+#, kde-format
+msgctxt "@action:intoolbar pull"
+msgid "Receive"
+msgstr "Receber"
+
+#: app/window/mainwindow.cpp:236 app/window/mainwindow.cpp:592
+#, kde-format
+msgctxt "@action"
+msgid "&History"
+msgstr "&Histórico"
+
+#: app/window/mainwindow.cpp:237 app/window/mainwindow.cpp:665
+#, kde-format
+msgctxt "@action"
+msgid "&Undo Last Commit"
+msgstr "&Desfazer último registro"
+
+#: app/window/mainwindow.cpp:238 app/window/mainwindow.cpp:601
+#, kde-format
+msgctxt "@action"
+msgid "Resolve &Conflicts…"
+msgstr "Resolver &conflitos…"
+
+#: app/window/mainwindow.cpp:239 app/window/mainwindow.cpp:607
+#, kde-format
+msgctxt "@action"
+msgid "&Initialize Repository Here"
+msgstr "&Iniciar repositório aqui"
+
+#: app/window/mainwindow.cpp:240 app/window/mainwindow.cpp:616
+#, kde-format
+msgctxt "@action"
+msgid "C&lone Here…"
+msgstr "C&lonar aqui…"
+
+#: app/window/mainwindow.cpp:241 app/window/mainwindow.cpp:625
+#, kde-format
+msgctxt "@action"
+msgid "Co&nnect to a Server…"
+msgstr "Co&nectar a um servidor…"
+
+#: app/window/mainwindow.cpp:242 app/window/mainwindow.cpp:634
+#, kde-format
+msgctxt "@action"
+msgid "Server &Address…"
+msgstr "Endereço do &servidor…"
+
+#: app/window/mainwindow.cpp:272
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Git is not installed, so the Git functions are off; browsing folders still "
+"works. Install the package “git” to use them."
+msgstr ""
+"O Git não está instalado, então as funções do Git estão desligadas; a "
+"navegação pelas pastas continua funcionando. Instale o pacote “git” para usá-"
+"las."
+
+#: app/window/mainwindow.cpp:280
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The installed Git (%1) is too old: Br Waypoint needs version %2 or newer. "
+"Update the package “git”."
+msgstr ""
+"O Git instalado (%1) é antigo demais: o Br Waypoint precisa da versão %2 ou "
+"mais nova. Atualize o pacote “git”."
+
+#: app/window/mainwindow.cpp:341 app/window/mainwindow.cpp:353
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Available inside a repository"
+msgstr "Disponível dentro de um repositório"
+
+#: app/window/mainwindow.cpp:345
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Go back to a branch to send"
+msgstr "Volte para uma ramificação para enviar"
+
+#: app/window/mainwindow.cpp:347
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This folder is ignored by the repository"
+msgstr "Esta pasta é ignorada pelo repositório"
+
+#: app/window/mainwindow.cpp:350
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Record the changes and send them to the server"
+msgstr "Registrar as alterações e enviá-las para o servidor"
+
+#: app/window/mainwindow.cpp:354
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Go back to a branch to receive"
+msgstr "Volte para uma ramificação para receber"
+
+#: app/window/mainwindow.cpp:355
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "A merge is in progress"
+msgstr "Há uma mesclagem em andamento"
+
+#: app/window/mainwindow.cpp:356
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Get the changes that are on the server"
+msgstr "Trazer as alterações que estão no servidor"
+
+#: app/window/mainwindow.cpp:563
+#, kde-format
+msgctxt "@action:inmenu File"
+msgid "New &Tab"
+msgstr "Nova &aba"
+
+#: app/window/mainwindow.cpp:571
+#, kde-format
+msgctxt "@action:inmenu File"
+msgid "&Close Tab"
+msgstr "&Fechar aba"
+
+#: app/window/mainwindow.cpp:642
+#, kde-format
+msgctxt "@action"
+msgid "Trust This Repository's &Filters"
+msgstr "Confiar nos &filtros deste repositório"
+
+#: app/window/mainwindow.cpp:643
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Run the repository's own filters (git-crypt, Git LFS) also when reading the "
+"state of the files"
+msgstr "Executa os filtros próprios do repositório (git-crypt, Git LFS) também ao ler o estado dos arquivos"
+
+#: app/window/mainwindow.cpp:658
+#, kde-format
+msgctxt "@action:inmenu Settings"
+msgid "&Identities and Connection…"
+msgstr "I&dentidades e conexão…"
+
+#: app/window/mainwindow.cpp:670
+#, kde-format
+msgctxt "@action"
+msgid "Sho&w Commands"
+msgstr "&Ver comando"
+
+#: app/window/mainwindow.cpp:671
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Show Commands"
+msgstr "Ver comando"
+
+#: app/window/mainwindow.cpp:672
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Before an action runs, show the Git commands it will run, ready to copy"
+msgstr ""
+"Antes de uma ação rodar, mostra os comandos Git que ela vai executar, "
+"prontos para copiar"
+
+#: app/window/mainwindow.cpp:678
+#, kde-format
+msgctxt "@action"
+msgid "Command &Log"
+msgstr "Registro de &comandos"
+
+#: app/window/mainwindow.cpp:685
+#, kde-format
+msgctxt "@action"
+msgid "&Advanced Mode"
+msgstr "M&odo avançado"
+
+#: app/window/mainwindow.cpp:686
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Advanced Mode"
+msgstr "Modo avançado"
+
+#: app/window/mainwindow.cpp:687
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Explicit staging area, Git's own terms and extra options such as rebase"
+msgstr ""
+"Área de preparação explícita, os termos do próprio Git e opções extras, como "
+"o rebase"
+
+#: app/window/mainwindow.cpp:697
+#, kde-format
+msgctxt "@action"
+msgid "Open &Terminal Here"
+msgstr "Abrir &terminal aqui"
+
+#: app/window/mainwindow.cpp:698
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Terminal"
+msgstr "Terminal"
+
+#: app/window/mainwindow.cpp:716
+#, kde-format
+msgctxt "@action:inmenu Settings"
+msgid "Application &Language…"
+msgstr "&Idioma do aplicativo…"
+
+#, kde-format
+#~ msgctxt "@info"
+#~ msgid "There is no merge in progress in this repository."
+#~ msgstr "Não há mesclagem em andamento neste repositório."

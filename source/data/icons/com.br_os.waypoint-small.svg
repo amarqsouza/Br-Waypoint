@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- Br Waypoint, simplified for 16, 22 and 24 px (specs.md, seção 2.3):
+       the circle keeps the proportion of the scalable icon (27 of 32). -->
+  <circle cx="8" cy="8" r="6.75" fill="#3a4654"/>
+  <path fill="none" stroke="#3cc8a6" stroke-linecap="round" stroke-width="1.35" d="M4.9 11.1L8 8L11.1 4.9M8 8L11.1 10.2"/>
+  <circle cx="4.9" cy="11.1" r="1.45" fill="#3cc8a6"/>
+  <circle cx="11.1" cy="4.9" r="1.7" fill="#3cc8a6"/>
+  <circle cx="11.1" cy="10.2" r="1.3" fill="#3cc8a6"/>
+</svg>

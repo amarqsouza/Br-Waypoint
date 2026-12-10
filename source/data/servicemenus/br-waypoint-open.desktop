@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Service
+MimeType=all/all;
+X-KDE-Protocols=file
+X-KDE-RequiredNumberOfUrls=1
+X-KDE-Priority=TopLevel
+X-KDE-Submenu=Br Waypoint
+Actions=openInBrWaypoint;
+
+[Desktop Action openInBrWaypoint]
+Name=Open in Br Waypoint
+Name[zh_CN]=在 Br Waypoint 中打开
+Name[hi]=Br Waypoint में खोलें
+Name[es]=Abrir en Br Waypoint
+Name[fr]=Ouvrir dans Br Waypoint
+Name[bn]=Br Waypoint-এ খুলুন
+Name[ru]=Открыть в Br Waypoint
+Name[id]=Buka di Br Waypoint
+Name[de]=In Br Waypoint öffnen
+Name[ja]=Br Waypoint で開く
+Name[mr]=Br Waypoint मध्ये उघडा
+Name[it]=Apri in Br Waypoint
+Name[pt_BR]=Abrir no Br Waypoint
+Icon=com.br_os.waypoint
+Exec=br-waypoint %f

@@ -1,0 +1,30 @@
+# Esquema de cores de teste (claro). Valores arbitrários, só para o teste
+# verificar que as cores de estado seguem o esquema ativo.
+[General]
+Name=Waypoint Test Light
+
+[Colors:View]
+BackgroundNormal=250,250,250
+BackgroundAlternate=240,240,240
+ForegroundNormal=20,20,20
+ForegroundInactive=110,110,110
+ForegroundActive=0,0,200
+ForegroundLink=0,0,180
+ForegroundVisited=90,0,140
+ForegroundNegative=180,0,0
+ForegroundNeutral=170,100,0
+ForegroundPositive=0,120,0
+DecorationFocus=0,0,200
+DecorationHover=0,0,220
+
+[Colors:Window]
+BackgroundNormal=235,235,235
+ForegroundNormal=20,20,20
+
+[Colors:Button]
+BackgroundNormal=240,240,240
+ForegroundNormal=20,20,20
+
+[Colors:Selection]
+BackgroundNormal=0,0,200
+ForegroundNormal=255,255,255

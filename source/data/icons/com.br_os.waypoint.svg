@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Br Waypoint: a route with waypoints and a fork (specs.md, seção 2.3).
+       Original drawing, in the geometry of the round app icons of Tela-circle. -->
+  <defs>
+    <linearGradient id="base" x1="32" x2="32" y1="5" y2="59" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4a5868"/>
+      <stop offset="1" stop-color="#2c3540"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="27" fill="url(#base)"/>
+  <g fill="none" stroke="#3cc8a6" stroke-linecap="round" stroke-width="3">
+    <path d="M19 45C19 38 24 33 31 33C38 33 45 27 45 19"/>
+    <path d="M31 33C38 33 45 35 45 41"/>
+  </g>
+  <g fill="#2f3944" stroke="#3cc8a6" stroke-width="2.6">
+    <circle cx="19" cy="45" r="3.6"/>
+    <circle cx="31" cy="33" r="3.6"/>
+    <circle cx="45" cy="41" r="3.6"/>
+  </g>
+  <circle cx="45" cy="19" r="4.6" fill="#3cc8a6"/>
+</svg>

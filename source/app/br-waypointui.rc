@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gui>
+<!--
+  Menus e barra de ferramentas do Br Waypoint (KXmlGui).
+  As ações padrão do KDE (voltar, avançar, subir, pasta pessoal, sair, atalhos,
+  barras de ferramentas) são posicionadas pelo ui_standards.rc do próprio KXmlGui.
+-->
+<gui name="br-waypoint" version="7"
+     xmlns="http://www.kde.org/standards/kxmlgui/1.0"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://www.kde.org/standards/kxmlgui/1.0 http://www.kde.org/standards/kxmlgui/1.0/kxmlgui.xsd">
+  <MenuBar>
+    <Menu name="file">
+      <Action name="new_tab"/>
+      <Action name="close_tab"/>
+      <Separator/>
+      <Action name="open_terminal"/>
+    </Menu>
+    <Menu name="view">
+      <Action name="command_log"/>
+    </Menu>
+    <Menu name="repository">
+      <text context="@title:menu">&amp;Repository</text>
+      <Action name="send"/>
+      <Action name="receive"/>
+      <Separator/>
+      <Action name="history"/>
+      <Separator/>
+      <Action name="conflicts"/>
+      <Action name="undo_commit"/>
+      <Separator/>
+      <Action name="initialize_here"/>
+      <Action name="clone_here"/>
+      <Action name="connect_server"/>
+      <Action name="change_server"/>
+      <Separator/>
+      <Action name="trust_filters"/>
+    </Menu>
+    <Menu name="settings">
+      <Action name="advanced_mode"/>
+      <Action name="show_commands"/>
+      <Separator/>
+      <Action name="identities"/>
+      <Action name="colorscheme_menu"/>
+      <Action name="app_language"/>
+    </Menu>
+  </MenuBar>
+  <ToolBar name="mainToolBar">
+    <text translationDomain="kxmlgui6">Main Toolbar</text>
+    <Action name="send"/>
+    <Action name="receive"/>
+    <Action name="history"/>
+    <Separator/>
+    <Action name="show_commands"/>
+    <Action name="open_terminal"/>
+    <Separator/>
+    <Action name="go_back"/>
+    <Action name="go_forward"/>
+    <Action name="go_up"/>
+    <Action name="go_home"/>
+    <Separator/>
+    <Action name="new_tab"/>
+    <Separator/>
+    <Action name="advanced_mode"/>
+  </ToolBar>
+</gui>

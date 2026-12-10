@@ -1,0 +1,16 @@
+# Gerados (specs.md, seção 5.1): nunca entram no Git
+/build/
+/dist/
+/br-waypoint-*.tar.gz
+
+# Configuração local de IDEs
+CMakeLists.txt.user*
+.vscode/
+.idea/
+
+# Documentos internos do projeto (levantamento de requisitos, roteiro de
+# aceite, aprovações): nunca entram no Git
+/specs.md
+/docs/MANUAL-TEST.md
+/docs/GLOSSARY.md
+/docs/icon-review/
