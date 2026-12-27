@@ -42,9 +42,13 @@ private Q_SLOTS:
     void initializeHere();
     void cloneDialog();
     void cloneRefusesCredentials();
+    void cloneOffersSshForm();
     void connectWithAddress();
     void connectToGitLabByPush();
     void connectWizardAddressRules();
+    void connectThroughSshUsesTheKey();
+    void connectThroughHttpsWarnsAboutTheToken();
+    void changeAddressOffersSshForm();
     void connectionTestFails();
     void changeAddressMasksCredentials();
     void ownServerNeedsValidHost();
@@ -56,6 +60,11 @@ private Q_SLOTS:
 private:
     QString makeRepository(const QString &name, bool withCommit = true);
     QString makeBare(const QString &name);
+    /// A key in ~/.ssh of the test's home: only its first line is ever read.
+    void makeSshKey();
+    /// Both forms of GitHub's addresses of "ana" lead to the folder of the test.
+    void redirectGitHub();
+    static QString savedAddress(const QString &root);
     void goTo(ConnectWizard &wizard, int page);
 
     QTemporaryDir m_home;
@@ -82,6 +91,26 @@ void TestM5Dialogs::init()
 void TestM5Dialogs::cleanup()
 {
     QFile::remove(m_home.filePath(QStringLiteral(".gitconfig")));
+    QDir(m_home.filePath(QStringLiteral(".ssh"))).removeRecursively();
+}
+
+void TestM5Dialogs::makeSshKey()
+{
+    QDir().mkpath(m_home.filePath(QStringLiteral(".ssh")));
+    writeFile(m_home.filePath(QStringLiteral(".ssh/id_ed25519")), "-----BEGIN OPENSSH PRIVATE KEY-----\n");
+}
+
+void TestM5Dialogs::redirectGitHub()
+{
+    const QString key = QStringLiteral("url.%1/.insteadOf").arg(m_dir->path());
+    git(m_dir->path(), {QStringLiteral("config"), QStringLiteral("--global"), QStringLiteral("--add"), key, QStringLiteral("https://github.com/ana/")});
+    git(m_dir->path(), {QStringLiteral("config"), QStringLiteral("--global"), QStringLiteral("--add"), key, QStringLiteral("git@github.com:ana/")});
+}
+
+QString TestM5Dialogs::savedAddress(const QString &root)
+{
+    // "git remote get-url" would follow the redirection.
+    return QString::fromUtf8(git(root, {QStringLiteral("config"), QStringLiteral("remote.origin.url")}).out.trimmed());
 }
 
 QString TestM5Dialogs::makeRepository(const QString &name, bool withCommit)
@@ -231,6 +260,35 @@ void TestM5Dialogs::cloneRefusesCredentials()
     QVERIFY(dialog.messageText().isEmpty());
 }
 
+void TestM5Dialogs::cloneOffersSshForm()
+{
+    const QString address = QStringLiteral("https://github.com/ana/site.git");
+    {
+        CloneDialog dialog(&m_runner, m_dir->path());
+        dialog.setAddress(address);
+        QVERIFY(!dialog.isSshFormOffered()); // there is no key
+    }
+    makeSshKey();
+    CloneDialog dialog(&m_runner, m_dir->path());
+    dialog.setAddress(QStringLiteral("https://example.invalid/ana/site.git"));
+    QVERIFY(!dialog.isSshFormOffered()); // the SSH form is only known for GitHub and GitLab
+    dialog.setAddress(address);
+    QVERIFY(dialog.isSshFormOffered());
+    dialog.setFolderName(QStringLiteral("minha cópia"));
+    dialog.useSshForm();
+    QVERIFY(!dialog.isSshFormOffered());
+    QCOMPARE(dialog.folderName(), QStringLiteral("minha cópia"));
+
+    // And it is a choice: HTTPS goes on working.
+    git(m_dir->path(), {QStringLiteral("clone"), QStringLiteral("-q"), QStringLiteral("--bare"), makeRepository(QStringLiteral("origem")), m_dir->filePath(QStringLiteral("site.git"))});
+    redirectGitHub();
+    dialog.setAddress(address);
+    QSignalSpy cloned(&dialog, &CloneDialog::cloned);
+    dialog.startClone();
+    QVERIFY(cloned.wait());
+    QCOMPARE(savedAddress(m_dir->filePath(QStringLiteral("minha cópia"))), address);
+}
+
 void TestM5Dialogs::connectWithAddress()
 {
     const QString root = makeRepository(QStringLiteral("meu projeto"));
@@ -333,6 +391,111 @@ void TestM5Dialogs::connectWizardAddressRules()
     https.setAddress(QStringLiteral("https://github.com/ana/meu-projeto"));
     QVERIFY(!https.isSshFormOffered());
     https.reject();
+}
+
+// With SSH chosen, an address copied from the browser was saved as it was. Reading a public
+// repository through HTTPS asks for nothing, so the test passed, and the login showed up only
+// when sending (Br Conversor, 27/12/2026).
+void TestM5Dialogs::connectThroughSshUsesTheKey()
+{
+    const QString root = makeRepository(QStringLiteral("projeto"));
+    makeBare(QStringLiteral("site.git"));
+    redirectGitHub();
+    ConnectWizard wizard(&m_runner, root, ConnectWizard::Mode::Connect);
+    wizard.show();
+    QVERIFY(QTest::qWaitFor([&wizard] {
+        return wizard.isReady();
+    }));
+    wizard.setService(ConnectWizard::Service::GitHub);
+    goTo(wizard, ConnectWizard::AddressPage);
+    wizard.setAddress(QStringLiteral("https://github.com/ana/site.git"));
+    QVERIFY(wizard.addressMessage().contains(QStringLiteral("git@github.com:ana/site.git")));
+    goTo(wizard, ConnectWizard::TestPage); // without using the button of the message
+    QCOMPARE(wizard.address(), QStringLiteral("git@github.com:ana/site.git"));
+    wizard.runConnectionTest();
+    QVERIFY(QTest::qWaitFor([&wizard] {
+        return wizard.testState() != ConnectWizard::TestState::Running;
+    }));
+    QCOMPARE(wizard.testState(), ConnectWizard::TestState::Empty);
+    QVERIFY(!wizard.testMessage().contains(QStringLiteral("token")));
+    goTo(wizard, ConnectWizard::SavePage);
+    QVERIFY(QTest::qWaitFor([&wizard] {
+        return wizard.isSaved();
+    }));
+    QCOMPARE(savedAddress(root), QStringLiteral("git@github.com:ana/site.git"));
+    wizard.reject();
+}
+
+void TestM5Dialogs::connectThroughHttpsWarnsAboutTheToken()
+{
+    const QString root = makeRepository(QStringLiteral("projeto"));
+    makeBare(QStringLiteral("site.git"));
+    redirectGitHub();
+    ConnectWizard wizard(&m_runner, root, ConnectWizard::Mode::Connect);
+    wizard.show();
+    QVERIFY(QTest::qWaitFor([&wizard] {
+        return wizard.isReady();
+    }));
+    goTo(wizard, ConnectWizard::ConnectionPage);
+    wizard.setUseSsh(false);
+    goTo(wizard, ConnectWizard::AddressPage);
+    wizard.setAddress(QStringLiteral("https://github.com/ana/site.git"));
+    goTo(wizard, ConnectWizard::TestPage);
+    // It was the user who chose HTTPS.
+    QCOMPARE(wizard.address(), QStringLiteral("https://github.com/ana/site.git"));
+    wizard.runConnectionTest();
+    QVERIFY(QTest::qWaitFor([&wizard] {
+        return wizard.testState() != ConnectWizard::TestState::Running;
+    }));
+    QCOMPARE(wizard.testState(), ConnectWizard::TestState::Empty);
+    QVERIFY(wizard.testMessage().contains(QStringLiteral("token")));
+    wizard.reject();
+}
+
+void TestM5Dialogs::changeAddressOffersSshForm()
+{
+    const QString root = makeRepository(QStringLiteral("projeto"));
+    git(root, {QStringLiteral("remote"), QStringLiteral("add"), QStringLiteral("origin"), QStringLiteral("https://github.com/ana/site.git")});
+    const auto open = [&root, this] {
+        auto wizard = std::make_unique<ConnectWizard>(&m_runner, root, ConnectWizard::Mode::ChangeAddress);
+        wizard->show();
+        return QTest::qWaitFor([&wizard] {
+            return wizard->isReady();
+        })
+            ? std::move(wizard)
+            : nullptr;
+    };
+    {
+        // Without a key, HTTPS is what works.
+        const auto wizard = open();
+        QVERIFY(wizard && !wizard->isSshFormOffered());
+        wizard->setAddress(QStringLiteral("https://github.com/ana/outro"));
+        QVERIFY(!wizard->isSshFormOffered());
+        wizard->reject();
+    }
+    makeSshKey();
+    {
+        // For the address in use, before anything is typed.
+        const auto wizard = open();
+        QVERIFY(wizard && wizard->isSshFormOffered());
+        wizard->useSshForm();
+        QCOMPARE(wizard->address(), QStringLiteral("git@github.com:ana/site.git"));
+        QVERIFY(!wizard->isSshFormOffered());
+        wizard->reject();
+    }
+    {
+        // Only an offer: there was no question about how to connect.
+        const auto wizard = open();
+        QVERIFY(wizard);
+        wizard->setAddress(QStringLiteral("https://github.com/ana/outro"));
+        QVERIFY(wizard->isSshFormOffered());
+        goTo(*wizard, ConnectWizard::TestPage);
+        QCOMPARE(wizard->address(), QStringLiteral("https://github.com/ana/outro"));
+        wizard->back();
+        wizard->useSshForm();
+        QCOMPARE(wizard->address(), QStringLiteral("git@github.com:ana/outro.git"));
+        wizard->reject();
+    }
 }
 
 void TestM5Dialogs::connectionTestFails()
@@ -516,7 +679,41 @@ void TestM5Dialogs::screenshotsForReview()
     wizard.setAddress(QStringLiteral("https://github.com/ana/meu-projeto"));
     QTest::qWait(200);
     QVERIFY(wizard.grab().save(folder + QStringLiteral("/conectar-4-endereco.png")));
+    makeBare(QStringLiteral("meu-projeto.git"));
+    redirectGitHub();
+    goTo(wizard, ConnectWizard::TestPage);
+    QTest::qWait(200);
+    QVERIFY(wizard.grab().save(folder + QStringLiteral("/conectar-5-teste.png")));
     wizard.reject();
+
+    // With a key, on the screens that only offer the SSH form.
+    makeSshKey();
+    QFile::remove(m_home.filePath(QStringLiteral(".gitconfig"))); // git would show where it was led to
+    const QString connected = makeRepository(QStringLiteral("com servidor"));
+    git(connected, {QStringLiteral("remote"), QStringLiteral("add"), QStringLiteral("origin"), QStringLiteral("https://github.com/ana/meu-projeto.git")});
+    ConnectWizard change(&m_runner, connected, ConnectWizard::Mode::ChangeAddress);
+    change.show();
+    QVERIFY(QTest::qWaitFor([&change] {
+        return change.isReady();
+    }));
+    QTest::qWait(500);
+    QVERIFY(change.grab().save(folder + QStringLiteral("/trocar-endereco.png")));
+    redirectGitHub();
+    change.setAddress(QStringLiteral("https://github.com/ana/meu-projeto.git"));
+    goTo(change, ConnectWizard::TestPage);
+    change.runConnectionTest();
+    QVERIFY(QTest::qWaitFor([&change] {
+        return change.testState() == ConnectWizard::TestState::Empty;
+    }));
+    QTest::qWait(500);
+    QVERIFY(change.grab().save(folder + QStringLiteral("/trocar-teste-https.png")));
+    change.reject();
+    CloneDialog cloneWithKey(&m_runner, m_dir->path());
+    cloneWithKey.show();
+    cloneWithKey.setAddress(QStringLiteral("https://github.com/ana/site.git"));
+    QTest::qWait(500);
+    QVERIFY(cloneWithKey.grab().save(folder + QStringLiteral("/clonar-ssh.png")));
+    cloneWithKey.close();
 
     IdentitiesDialog identities(&m_runner);
     identities.show();

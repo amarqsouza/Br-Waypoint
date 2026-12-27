@@ -18,6 +18,7 @@
 #include <QAction>
 #include <QButtonGroup>
 #include <QCheckBox>
+#include <QDir>
 #include <QDesktopServices>
 #include <QFileInfo>
 #include <QFormLayout>
@@ -111,6 +112,7 @@ ConnectWizard::ConnectWizard(GitRunner *runner, const QString &repositoryRoot, M
     , m_root(repositoryRoot)
     , m_folderName(QFileInfo(repositoryRoot).fileName())
     , m_mode(mode)
+    , m_hasSshKey(!SshKeys::find(SshKeys::directory(QDir::homePath())).isEmpty())
 {
     setWindowTitle(mode == Mode::Connect ? i18nc("@title:window", "Connect to a Server") : i18nc("@title:window", "Change the Server's Address"));
     setOption(QWizard::NoBackButtonOnLastPage, false);
@@ -471,6 +473,12 @@ void ConnectWizard::buildAddressPage()
         return m_ready && RemoteAddress::parse(m_address->text()).isValid();
     };
     m_addressPage->leave = [this] {
+        if (m_mode == Mode::Connect && m_useSsh && !m_sshForm.isEmpty()) {
+            // SSH was chosen, and git ignores the keys with an https:// address. The connection
+            // test would not notice: reading a public repository asks for nothing.
+            m_convertedAddress = m_sshForm;
+            setAddress(m_sshForm);
+        }
         return confirmAddressChange();
     };
     m_addressPage->next = [] {
@@ -517,7 +525,17 @@ void ConnectWizard::validateAddress()
                                KMessageWidget::Information,
                                i18nc("@info address", "This repository is already connected to %1. Continuing changes the address of the server.", masked));
         } else {
-            FailureTexts::show(m_currentMessage, KMessageWidget::Information, i18nc("@info address", "Current address: %1", masked));
+            QString text = i18nc("@info address", "Current address: %1", masked);
+            const QString sshForm = current.kind == RemoteAddress::Kind::Https && m_hasSshKey ? current.sshForm() : QString();
+            const bool offer = address.problem == RemoteAddress::Problem::Empty && !sshForm.isEmpty();
+            if (offer) {
+                m_sshForm = sshForm;
+                text += QLatin1String("\n\n") + FailureTexts::sshFormHint(sshForm);
+            }
+            FailureTexts::show(m_currentMessage, KMessageWidget::Information, text);
+            if (offer) {
+                addSshFormAction(m_currentMessage);
+            }
         }
     } else {
         m_currentMessage->hide();
@@ -533,19 +551,27 @@ void ConnectWizard::validateAddress()
             connect(use, &QAction::triggered, this, &ConnectWizard::useAddressWithoutCredential);
             m_addressMessage->addAction(use);
         }
-    } else if (m_useSsh && address.kind == RemoteAddress::Kind::Https && !address.sshForm().isEmpty()) {
-        // Copied from the browser, but the connection is through SSH (seção 7.2.3).
+    } else if ((m_mode == Mode::Connect ? m_useSsh : m_hasSshKey) && address.kind == RemoteAddress::Kind::Https && !address.sshForm().isEmpty()) {
+        // Copied from the browser, but the connection is through SSH (seção 7.2.3). When only
+        // changing the address, how to connect was not asked: it is an offer.
         m_sshForm = address.sshForm();
         FailureTexts::show(m_addressMessage,
                            KMessageWidget::Information,
-                           i18nc("@info address", "This is the address shown in the browser. To connect with your SSH key, use its SSH form: %1", m_sshForm));
-        auto *use = new QAction(QIcon::fromTheme(QStringLiteral("network-connect")), i18nc("@action:button", "Use the SSH Form"), m_addressMessage);
-        connect(use, &QAction::triggered, this, &ConnectWizard::useSshForm);
-        m_addressMessage->addAction(use);
+                           m_mode == Mode::Connect
+                               ? i18nc("@info address", "This is the address shown in the browser. To connect with your SSH key, its SSH form will be used: %1", m_sshForm)
+                               : FailureTexts::sshFormHint(m_sshForm));
+        addSshFormAction(m_addressMessage);
     } else {
         m_addressMessage->hide();
     }
     m_addressPage->changed();
+}
+
+void ConnectWizard::addSshFormAction(KMessageWidget *message)
+{
+    auto *use = new QAction(QIcon::fromTheme(QStringLiteral("network-connect")), i18nc("@action:button", "Use the SSH Form"), message);
+    connect(use, &QAction::triggered, this, &ConnectWizard::useSshForm);
+    message->addAction(use);
 }
 
 bool ConnectWizard::confirmAddressChange()
@@ -610,9 +636,13 @@ void ConnectWizard::enterTestPage()
     }
     const bool ssh = address.kind == RemoteAddress::Kind::Ssh || address.kind == RemoteAddress::Kind::ScpLike;
     if (ssh) {
-        m_testIntro->setText(i18nc("@info",
-                                   "On the first connection to a server, a window asks to confirm the server's fingerprint. "
-                                   "If your key has a passphrase, it is asked too; check “remember” to keep it in the KDE wallet."));
+        QString text = i18nc("@info",
+                             "On the first connection to a server, a window asks to confirm the server's fingerprint. "
+                             "If your key has a passphrase, it is asked too; check “remember” to keep it in the KDE wallet.");
+        if (address.address == m_convertedAddress) {
+            text.prepend(i18nc("@info address", "The address was changed to its SSH form, to use your key: %1", address.address) + QLatin1String("\n\n"));
+        }
+        m_testIntro->setText(text);
     } else if (address.kind == RemoteAddress::Kind::Https) {
         m_testIntro->setText(i18nc("@info",
                                    "If the server asks who you are, a window asks for the user name and the password: "
@@ -665,15 +695,15 @@ void ConnectWizard::testFinished(GitJob *job)
     if (job->succeeded()) {
         const bool content = RemoteOperations::serverHasContent(job->lastResult());
         m_testState = content ? TestState::HasContent : TestState::Empty;
-        if (content) {
-            FailureTexts::show(m_testMessage,
-                               KMessageWidget::Warning,
-                               i18nc("@info",
-                                     "Connected. The repository on the server already has commits (it was created with a README, for example). "
-                                     "On the first send, Br Waypoint first receives them and joins them with yours."));
-        } else {
-            FailureTexts::show(m_testMessage, KMessageWidget::Positive, i18nc("@info", "Connected. The repository on the server is empty, ready for the first send."));
+        QString text = content ? i18nc("@info",
+                                       "Connected. The repository on the server already has commits (it was created with a README, for example). "
+                                       "On the first send, Br Waypoint first receives them and joins them with yours.")
+                               : i18nc("@info", "Connected. The repository on the server is empty, ready for the first send.");
+        if (RemoteAddress::parse(m_testedAddress).kind == RemoteAddress::Kind::Https) {
+            text += QLatin1String("\n\n")
+                + i18nc("@info", "This test only reads. If no window asked who you are, the repository is public, and the user name and the token will be asked for on the first send.");
         }
+        FailureTexts::show(m_testMessage, content ? KMessageWidget::Warning : KMessageWidget::Positive, text);
     } else if (job->isCanceled()) {
         m_testState = TestState::NotRun;
         m_testMessage->hide();
@@ -861,7 +891,7 @@ QString ConnectWizard::addressMessage() const
 
 bool ConnectWizard::isSshFormOffered() const
 {
-    return !m_sshForm.isEmpty() && !m_addressMessage->isHidden();
+    return !m_sshForm.isEmpty() && !(m_addressMessage->isHidden() && m_currentMessage->isHidden());
 }
 
 void ConnectWizard::useSshForm()

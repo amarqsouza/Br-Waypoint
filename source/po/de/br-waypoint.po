@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: br-waypoint\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 19:11-0300\n"
+"POT-Creation-Date: 2026-12-27 05:26-0300\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -17,13 +17,13 @@ msgctxt "@title:menu"
 msgid "&Repository"
 msgstr "&Repository"
 
-#: app/dialogs/clonedialog.cpp:32
+#: app/dialogs/clonedialog.cpp:34
 #, kde-format
 msgctxt "@title:window"
 msgid "Clone Here"
 msgstr "Hier klonen"
 
-#: app/dialogs/clonedialog.cpp:35
+#: app/dialogs/clonedialog.cpp:37
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -35,38 +35,38 @@ msgstr ""
 "neuen Ordner hier. Bei GitHub und GitLab steht die Adresse auf der Seite des "
 "Repositorys unter „Code“."
 
-#: app/dialogs/clonedialog.cpp:49 app/dialogs/connectwizard.cpp:449
+#: app/dialogs/clonedialog.cpp:51 app/dialogs/connectwizard.cpp:451
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Address:"
 msgstr "Adresse:"
 
-#: app/dialogs/clonedialog.cpp:50
+#: app/dialogs/clonedialog.cpp:52
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New folder:"
 msgstr "Neuer Ordner:"
 
-#: app/dialogs/clonedialog.cpp:63 app/dialogs/receivedialog.cpp:57
+#: app/dialogs/clonedialog.cpp:65 app/dialogs/receivedialog.cpp:57
 #: app/dialogs/senddialog.cpp:677
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Identities and Connection"
 msgstr "Identitäten und Verbindung öffnen"
 
-#: app/dialogs/clonedialog.cpp:65
+#: app/dialogs/clonedialog.cpp:67
 #, kde-format
 msgctxt "@action:button"
 msgid "Clone"
 msgstr "Klonen"
 
-#: app/dialogs/clonedialog.cpp:134
+#: app/dialogs/clonedialog.cpp:137
 #, kde-format
 msgctxt "@info"
 msgid "Choose a name for the new folder, without “/”."
 msgstr "Wählen Sie einen Namen für den neuen Ordner, ohne „/“."
 
-#: app/dialogs/clonedialog.cpp:136
+#: app/dialogs/clonedialog.cpp:139
 #, kde-format
 msgctxt "@info folder name"
 msgid ""
@@ -76,26 +76,32 @@ msgstr ""
 "Hier gibt es schon einen Ordner namens „%1“, und er ist nicht leer. Wählen "
 "Sie einen anderen Namen."
 
-#: app/dialogs/clonedialog.cpp:145
+#: app/dialogs/clonedialog.cpp:148
 #, kde-format
 msgctxt "@info path"
 msgid "It will be created at %1"
 msgstr "Er wird angelegt in %1"
 
-#: app/dialogs/clonedialog.cpp:150 app/dialogs/connectwizard.cpp:508
-#: app/dialogs/connectwizard.cpp:532
+#: app/dialogs/clonedialog.cpp:153 app/dialogs/connectwizard.cpp:516
+#: app/dialogs/connectwizard.cpp:550
 #, kde-format
 msgctxt "@action:button"
 msgid "Use the Address Without It"
 msgstr "Adresse ohne verwenden"
 
-#: app/dialogs/clonedialog.cpp:203
+#: app/dialogs/clonedialog.cpp:163 app/dialogs/connectwizard.cpp:572
+#, kde-format
+msgctxt "@action:button"
+msgid "Use the SSH Form"
+msgstr "SSH-Form verwenden"
+
+#: app/dialogs/clonedialog.cpp:225
 #, kde-format
 msgctxt "@info:progress"
 msgid "Copying the repository from the server…"
 msgstr "Repository wird vom Server kopiert …"
 
-#: app/dialogs/clonedialog.cpp:220
+#: app/dialogs/clonedialog.cpp:242
 #, kde-format
 msgctxt "@info"
 msgid "Cloning was canceled."
@@ -375,25 +381,25 @@ msgctxt "@action:button"
 msgid "Keep Resolving"
 msgstr "Weiter lösen"
 
-#: app/dialogs/connectwizard.cpp:115 app/dialogs/connectwizard.cpp:562
+#: app/dialogs/connectwizard.cpp:117 app/dialogs/connectwizard.cpp:588
 #, kde-format
 msgctxt "@title:window"
 msgid "Change the Server's Address"
 msgstr "Serveradresse ändern"
 
-#: app/dialogs/connectwizard.cpp:115
+#: app/dialogs/connectwizard.cpp:117
 #, kde-format
 msgctxt "@title:window"
 msgid "Connect to a Server"
 msgstr "Mit einem Server verbinden"
 
-#: app/dialogs/connectwizard.cpp:150
+#: app/dialogs/connectwizard.cpp:152
 #, kde-format
 msgctxt "@title"
 msgid "Where Will the Repository Be?"
 msgstr "Wo soll das Repository liegen?"
 
-#: app/dialogs/connectwizard.cpp:151
+#: app/dialogs/connectwizard.cpp:153
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -403,25 +409,25 @@ msgstr ""
 "Br Waypoint verbindet dieses Repository mit einem Server, damit seine "
 "Einträge dorthin gesendet und von dort empfangen werden können."
 
-#: app/dialogs/connectwizard.cpp:155
+#: app/dialogs/connectwizard.cpp:157
 #, kde-format
 msgctxt "@option:radio"
 msgid "My own server, through SSH"
 msgstr "Mein eigener Server, über SSH"
 
-#: app/dialogs/connectwizard.cpp:156
+#: app/dialogs/connectwizard.cpp:158
 #, kde-format
 msgctxt "@option:radio"
 msgid "I already have the address of the repository"
 msgstr "Ich habe die Adresse des Repositorys schon"
 
-#: app/dialogs/connectwizard.cpp:185
+#: app/dialogs/connectwizard.cpp:187
 #, kde-format
 msgctxt "@title"
 msgid "How Will You Connect?"
 msgstr "Wie verbinden Sie sich?"
 
-#: app/dialogs/connectwizard.cpp:187
+#: app/dialogs/connectwizard.cpp:189
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -431,19 +437,19 @@ msgstr ""
 "GitHub und GitLab akzeptieren für Git nicht das Passwort des Kontos: Sie "
 "brauchen einen SSH-Schlüssel oder ein Token. Das wird einmal eingerichtet."
 
-#: app/dialogs/connectwizard.cpp:190
+#: app/dialogs/connectwizard.cpp:192
 #, kde-format
 msgctxt "@option:radio"
 msgid "With an SSH key (recommended)"
 msgstr "Mit einem SSH-Schlüssel (empfohlen)"
 
-#: app/dialogs/connectwizard.cpp:191
+#: app/dialogs/connectwizard.cpp:193
 #, kde-format
 msgctxt "@option:radio"
 msgid "Through HTTPS, with a token"
 msgstr "Über HTTPS, mit einem Token"
 
-#: app/dialogs/connectwizard.cpp:243
+#: app/dialogs/connectwizard.cpp:245
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -455,7 +461,7 @@ msgstr ""
 "Token in das Passwortfeld ein; kreuzen Sie „merken“ an, um es in der KDE-"
 "Brieftasche zu speichern. Br Waypoint sieht das Token nie."
 
-#: app/dialogs/connectwizard.cpp:248
+#: app/dialogs/connectwizard.cpp:250
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -468,13 +474,13 @@ msgstr ""
 "Ablaufdatum. Wenn es abläuft, schlägt das Senden fehl, und Sie erstellen ein "
 "neues."
 
-#: app/dialogs/connectwizard.cpp:251 app/dialogs/identitiesdialog.cpp:147
+#: app/dialogs/connectwizard.cpp:253 app/dialogs/identitiesdialog.cpp:147
 #, kde-format
 msgctxt "@action:button"
 msgid "Open GitHub's Token Page"
 msgstr "Token-Seite von GitHub öffnen"
 
-#: app/dialogs/connectwizard.cpp:255
+#: app/dialogs/connectwizard.cpp:257
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -484,13 +490,13 @@ msgstr ""
 "Erstellen Sie ein persönliches Zugriffstoken mit dem Bereich "
 "„write_repository“ und einem Ablaufdatum."
 
-#: app/dialogs/connectwizard.cpp:257 app/dialogs/identitiesdialog.cpp:148
+#: app/dialogs/connectwizard.cpp:259 app/dialogs/identitiesdialog.cpp:148
 #, kde-format
 msgctxt "@action:button"
 msgid "Open GitLab's Token Page"
 msgstr "Token-Seite von GitLab öffnen"
 
-#: app/dialogs/connectwizard.cpp:261
+#: app/dialogs/connectwizard.cpp:263
 #, kde-format
 msgctxt "@info"
 msgid "Your server tells which user and token, or password, to use."
@@ -498,7 +504,7 @@ msgstr ""
 "Ihr Server sagt Ihnen, welchen Benutzer und welches Token oder Passwort Sie "
 "verwenden."
 
-#: app/dialogs/connectwizard.cpp:276
+#: app/dialogs/connectwizard.cpp:278
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -510,13 +516,13 @@ msgstr ""
 "„.gitignore“ noch „license“ an. Das Repository muss leer entstehen, weil "
 "sein Inhalt schon auf diesem Computer liegt."
 
-#: app/dialogs/connectwizard.cpp:279
+#: app/dialogs/connectwizard.cpp:281
 #, kde-format
 msgctxt "@action:button"
 msgid "Open GitHub to Create the Repository"
 msgstr "GitHub öffnen, um das Repository anzulegen"
 
-#: app/dialogs/connectwizard.cpp:287
+#: app/dialogs/connectwizard.cpp:289
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -529,31 +535,31 @@ msgstr ""
 "seine Adresse und fahren Sie fort. Wenn das Repository schon existiert, "
 "fahren Sie einfach fort."
 
-#: app/dialogs/connectwizard.cpp:297
+#: app/dialogs/connectwizard.cpp:299
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "your user name or group"
 msgstr "Ihr Benutzername oder Ihre Gruppe"
 
-#: app/dialogs/connectwizard.cpp:298
+#: app/dialogs/connectwizard.cpp:300
 #, kde-format
 msgctxt "@option:check"
 msgid "The project already exists on GitLab"
 msgstr "Das Projekt existiert schon auf GitLab"
 
-#: app/dialogs/connectwizard.cpp:299
+#: app/dialogs/connectwizard.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Open GitLab's New Project Page"
 msgstr "Seite für ein neues Projekt bei GitLab öffnen"
 
-#: app/dialogs/connectwizard.cpp:304
+#: app/dialogs/connectwizard.cpp:306
 #, kde-format
 msgctxt "@label:textbox"
 msgid "User or group on GitLab:"
 msgstr "Benutzer oder Gruppe bei GitLab:"
 
-#: app/dialogs/connectwizard.cpp:308
+#: app/dialogs/connectwizard.cpp:310
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -565,37 +571,37 @@ msgstr ""
 "Projekt. Schon benutzte oder umbenannte Pfade funktionieren nicht: Legen Sie "
 "das Projekt dann auf der Seite von GitLab an."
 
-#: app/dialogs/connectwizard.cpp:319
+#: app/dialogs/connectwizard.cpp:321
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "user@server"
 msgstr "benutzer@server"
 
-#: app/dialogs/connectwizard.cpp:322
+#: app/dialogs/connectwizard.cpp:324
 #, kde-format
 msgctxt "@option:check"
 msgid "The repository already exists on the server"
 msgstr "Das Repository existiert schon auf dem Server"
 
-#: app/dialogs/connectwizard.cpp:323
+#: app/dialogs/connectwizard.cpp:325
 #, kde-format
 msgctxt "@action:button"
 msgid "Create on the Server"
 msgstr "Auf dem Server anlegen"
 
-#: app/dialogs/connectwizard.cpp:334
+#: app/dialogs/connectwizard.cpp:336
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Server:"
 msgstr "Server:"
 
-#: app/dialogs/connectwizard.cpp:335
+#: app/dialogs/connectwizard.cpp:337
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Path on the server:"
 msgstr "Pfad auf dem Server:"
 
-#: app/dialogs/connectwizard.cpp:339
+#: app/dialogs/connectwizard.cpp:341
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -605,25 +611,25 @@ msgstr ""
 "Br Waypoint legt über SSH ein leeres Repository auf dem Server an. Ein "
 "relativer Pfad beginnt in Ihrem persönlichen Ordner auf dem Server."
 
-#: app/dialogs/connectwizard.cpp:388
+#: app/dialogs/connectwizard.cpp:390
 #, kde-format
 msgctxt "@title"
 msgid "Create the Repository on GitHub"
 msgstr "Repository bei GitHub anlegen"
 
-#: app/dialogs/connectwizard.cpp:391
+#: app/dialogs/connectwizard.cpp:393
 #, kde-format
 msgctxt "@title"
 msgid "The Project on GitLab"
 msgstr "Das Projekt bei GitLab"
 
-#: app/dialogs/connectwizard.cpp:394
+#: app/dialogs/connectwizard.cpp:396
 #, kde-format
 msgctxt "@title"
 msgid "Create the Repository on the Server"
 msgstr "Repository auf dem Server anlegen"
 
-#: app/dialogs/connectwizard.cpp:405
+#: app/dialogs/connectwizard.cpp:407
 #, kde-format
 msgctxt "@info"
 msgid "Type the server as “server” or “user@server”, without spaces."
@@ -631,19 +637,19 @@ msgstr ""
 "Geben Sie den Server als „server“ oder „benutzer@server“ ein, ohne "
 "Leerzeichen."
 
-#: app/dialogs/connectwizard.cpp:409
+#: app/dialogs/connectwizard.cpp:411
 #, kde-format
 msgctxt "@info"
 msgid "Type a path on the server that does not start with “-”."
 msgstr "Geben Sie einen Pfad auf dem Server ein, der nicht mit „-“ beginnt."
 
-#: app/dialogs/connectwizard.cpp:413
+#: app/dialogs/connectwizard.cpp:415
 #, kde-format
 msgctxt "@info:progress"
 msgid "Creating the repository on the server…"
 msgstr "Repository wird auf dem Server angelegt …"
 
-#: app/dialogs/connectwizard.cpp:421 app/dialogs/identitiesdialog.cpp:411
+#: app/dialogs/connectwizard.cpp:423 app/dialogs/identitiesdialog.cpp:411
 #, kde-format
 msgctxt "@info"
 msgid "The program ssh is not installed. Install the package “openssh-client”."
@@ -651,13 +657,13 @@ msgstr ""
 "Das Programm ssh ist nicht installiert. Installieren Sie das Paket „openssh-"
 "client“."
 
-#: app/dialogs/connectwizard.cpp:424
+#: app/dialogs/connectwizard.cpp:426
 #, kde-format
 msgctxt "@info"
 msgid "Repository created on the server."
 msgstr "Repository auf dem Server angelegt."
 
-#: app/dialogs/connectwizard.cpp:428
+#: app/dialogs/connectwizard.cpp:430
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -667,13 +673,13 @@ msgstr ""
 "Das Repository konnte nicht auf dem Server angelegt werden. Die "
 "ursprüngliche Meldung steht in den Details."
 
-#: app/dialogs/connectwizard.cpp:439
+#: app/dialogs/connectwizard.cpp:441
 #, kde-format
 msgctxt "@title"
 msgid "Address of the Repository"
 msgstr "Adresse des Repositorys"
 
-#: app/dialogs/connectwizard.cpp:440
+#: app/dialogs/connectwizard.cpp:442
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -683,7 +689,7 @@ msgstr ""
 "Fügen Sie die Adresse des Repositorys auf dem Server ein. Bei GitHub und "
 "GitLab steht sie auf der Seite des Repositorys unter „Code“."
 
-#: app/dialogs/connectwizard.cpp:505
+#: app/dialogs/connectwizard.cpp:513
 #, kde-format
 msgctxt "@info address"
 msgid ""
@@ -695,7 +701,7 @@ msgstr ""
 "Token, im Klartext in den Einstellungen des Repositorys gespeichert. "
 "Verwenden Sie die Adresse ohne: Git fragt bei Bedarf nach der Anmeldung."
 
-#: app/dialogs/connectwizard.cpp:518
+#: app/dialogs/connectwizard.cpp:526
 #, kde-format
 msgctxt "@info address"
 msgid ""
@@ -705,47 +711,41 @@ msgstr ""
 "Dieses Repository ist schon mit %1 verbunden. Wenn Sie fortfahren, ändert "
 "sich die Adresse des Servers."
 
-#: app/dialogs/connectwizard.cpp:520
+#: app/dialogs/connectwizard.cpp:528
 #, kde-format
 msgctxt "@info address"
 msgid "Current address: %1"
 msgstr "Aktuelle Adresse: %1"
 
-#: app/dialogs/connectwizard.cpp:541
+#: app/dialogs/connectwizard.cpp:561
 #, kde-format
 msgctxt "@info address"
 msgid ""
-"This is the address shown in the browser. To connect with your SSH key, use "
-"its SSH form: %1"
+"This is the address shown in the browser. To connect with your SSH key, its "
+"SSH form will be used: %1"
 msgstr ""
 "Das ist die Adresse aus dem Browser. Um sich mit Ihrem SSH-Schlüssel zu "
-"verbinden, verwenden Sie ihre SSH-Form: %1"
+"verbinden, wird ihre SSH-Form verwendet: %1"
 
-#: app/dialogs/connectwizard.cpp:542
-#, kde-format
-msgctxt "@action:button"
-msgid "Use the SSH Form"
-msgstr "SSH-Form verwenden"
-
-#: app/dialogs/connectwizard.cpp:559
+#: app/dialogs/connectwizard.cpp:585
 #, kde-format
 msgctxt "@info addresses"
 msgid "Change the address of the server from %1 to %2?"
 msgstr "Adresse des Servers von %1 in %2 ändern?"
 
-#: app/dialogs/connectwizard.cpp:563
+#: app/dialogs/connectwizard.cpp:589
 #, kde-format
 msgctxt "@action:button"
 msgid "Change the Address"
 msgstr "Adresse ändern"
 
-#: app/dialogs/connectwizard.cpp:570
+#: app/dialogs/connectwizard.cpp:596
 #, kde-format
 msgctxt "@title"
 msgid "Test the Connection"
 msgstr "Verbindung testen"
 
-#: app/dialogs/connectwizard.cpp:571
+#: app/dialogs/connectwizard.cpp:597
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -755,13 +755,13 @@ msgstr ""
 "Br Waypoint kontaktiert den Server, ohne etwas zu ändern, um Adresse und "
 "Verbindung zu prüfen."
 
-#: app/dialogs/connectwizard.cpp:577 app/dialogs/identitiesdialog.cpp:128
+#: app/dialogs/connectwizard.cpp:603 app/dialogs/identitiesdialog.cpp:128
 #, kde-format
 msgctxt "@action:button"
 msgid "Test the Connection"
 msgstr "Verbindung testen"
 
-#: app/dialogs/connectwizard.cpp:614
+#: app/dialogs/connectwizard.cpp:640
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -774,7 +774,15 @@ msgstr ""
 "wird auch sie abgefragt; kreuzen Sie „merken“ an, um sie in der KDE-"
 "Brieftasche zu speichern."
 
-#: app/dialogs/connectwizard.cpp:618
+#: app/dialogs/connectwizard.cpp:643
+#, kde-format
+msgctxt "@info address"
+msgid "The address was changed to its SSH form, to use your key: %1"
+msgstr ""
+"Die Adresse wurde in ihre SSH-Form geändert, um Ihren Schlüssel zu "
+"verwenden: %1"
+
+#: app/dialogs/connectwizard.cpp:648
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -786,7 +794,7 @@ msgstr ""
 "Benutzername und Passwort: Fügen Sie bei GitHub und GitLab das Token als "
 "Passwort ein und kreuzen Sie „merken“ an."
 
-#: app/dialogs/connectwizard.cpp:621
+#: app/dialogs/connectwizard.cpp:651
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -795,7 +803,7 @@ msgstr ""
 "Das Repository ist ein Ordner auf diesem Computer: Eine Anmeldung ist nicht "
 "nötig."
 
-#: app/dialogs/connectwizard.cpp:627
+#: app/dialogs/connectwizard.cpp:657
 #, kde-format
 msgctxt "@info link to the service's page"
 msgid ""
@@ -805,7 +813,7 @@ msgstr ""
 "Vergleichen Sie den Fingerabdruck mit der <a href=\"%1\">offiziellen Liste "
 "des Dienstes</a>, bevor Sie „yes“ antworten."
 
-#: app/dialogs/connectwizard.cpp:639
+#: app/dialogs/connectwizard.cpp:669
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -815,7 +823,7 @@ msgstr ""
 "GitLab legt das Projekt beim ersten Senden an, daher gibt es noch nichts zu "
 "testen."
 
-#: app/dialogs/connectwizard.cpp:672
+#: app/dialogs/connectwizard.cpp:699
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -827,7 +835,7 @@ msgstr ""
 "Beispiel mit einem README angelegt). Beim ersten Senden empfängt Br Waypoint "
 "sie zuerst und führt sie mit Ihren zusammen."
 
-#: app/dialogs/connectwizard.cpp:675
+#: app/dialogs/connectwizard.cpp:701
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -836,7 +844,18 @@ msgstr ""
 "Verbunden. Das Repository auf dem Server ist leer und bereit für das erste "
 "Senden."
 
-#: app/dialogs/connectwizard.cpp:687
+#: app/dialogs/connectwizard.cpp:704
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This test only reads. If no window asked who you are, the repository is "
+"public, and the user name and the token will be asked for on the first send."
+msgstr ""
+"Dieser Test liest nur. Wenn kein Fenster gefragt hat, wer Sie sind, ist das "
+"Repository öffentlich, und Benutzername und Token werden beim ersten Senden "
+"abgefragt."
+
+#: app/dialogs/connectwizard.cpp:717
 #, kde-format
 msgctxt "@info"
 msgid "If you connect with a token, it may have expired: create another one."
@@ -844,7 +863,7 @@ msgstr ""
 "Wenn Sie sich mit einem Token verbinden, ist es vielleicht abgelaufen: "
 "Erstellen Sie ein neues."
 
-#: app/dialogs/connectwizard.cpp:689
+#: app/dialogs/connectwizard.cpp:719
 #, kde-format
 msgctxt "@info"
 msgid "Nothing was saved. Go back to check the address or the connection."
@@ -852,25 +871,25 @@ msgstr ""
 "Es wurde nichts gespeichert. Gehen Sie zurück, um Adresse oder Verbindung zu "
 "prüfen."
 
-#: app/dialogs/connectwizard.cpp:698
+#: app/dialogs/connectwizard.cpp:728
 #, kde-format
 msgctxt "@title"
 msgid "Save the Server"
 msgstr "Server speichern"
 
-#: app/dialogs/connectwizard.cpp:728
+#: app/dialogs/connectwizard.cpp:758
 #, kde-format
 msgctxt "@info"
 msgid "The address of the server did not change."
 msgstr "Die Adresse des Servers hat sich nicht geändert."
 
-#: app/dialogs/connectwizard.cpp:739
+#: app/dialogs/connectwizard.cpp:769
 #, kde-format
 msgctxt "@info"
 msgid "Nothing was saved."
 msgstr "Es wurde nichts gespeichert."
 
-#: app/dialogs/connectwizard.cpp:746
+#: app/dialogs/connectwizard.cpp:776
 #, kde-format
 msgctxt "@info"
 msgid "The server could not be saved. The original message is in the details."
@@ -878,25 +897,25 @@ msgstr ""
 "Der Server konnte nicht gespeichert werden. Die ursprüngliche Meldung steht "
 "in den Details."
 
-#: app/dialogs/connectwizard.cpp:754
+#: app/dialogs/connectwizard.cpp:784
 #, kde-format
 msgctxt "@info address"
 msgid "Server saved: %1"
 msgstr "Server gespeichert: %1"
 
-#: app/dialogs/connectwizard.cpp:758
+#: app/dialogs/connectwizard.cpp:788
 #, kde-format
 msgctxt "@option:check"
 msgid "Send the commits now (the server's commits are received first)"
 msgstr "Einträge jetzt senden (die des Servers werden zuerst empfangen)"
 
-#: app/dialogs/connectwizard.cpp:759
+#: app/dialogs/connectwizard.cpp:789
 #, kde-format
 msgctxt "@option:check"
 msgid "Send the commits to the server now"
 msgstr "Einträge jetzt an den Server senden"
 
-#: app/dialogs/connectwizard.cpp:761
+#: app/dialogs/connectwizard.cpp:791
 #, kde-format
 msgctxt "@option:check"
 msgid "Record the files and send them now"
@@ -1013,31 +1032,42 @@ msgstr ""
 "Programme es lesen können. Verwenden Sie die Adresse ohne: Git fragt bei "
 "Bedarf nach der Anmeldung."
 
-#: app/dialogs/failuretexts.cpp:66
+#: app/dialogs/failuretexts.cpp:67
+#, kde-format
+msgctxt "@info address"
+msgid ""
+"With an https:// address, sending asks for a user name and a token. This "
+"computer has an SSH key: to use it, change to the SSH form of the address, %1"
+msgstr ""
+"Bei einer https://-Adresse fragt das Senden nach Benutzername und Token. "
+"Dieser Computer hat einen SSH-Schlüssel: Um ihn zu verwenden, wechseln Sie "
+"zur SSH-Form der Adresse, %1"
+
+#: app/dialogs/failuretexts.cpp:73
 #, kde-format
 msgctxt "@info"
 msgid "Your commits stay saved on this computer."
 msgstr "Ihre Einträge bleiben auf diesem Computer gespeichert."
 
-#: app/dialogs/failuretexts.cpp:70
+#: app/dialogs/failuretexts.cpp:77
 #, kde-format
 msgctxt "@info"
 msgid "Changes sent to the server."
 msgstr "Änderungen an den Server gesendet."
 
-#: app/dialogs/failuretexts.cpp:71
+#: app/dialogs/failuretexts.cpp:78
 #, kde-format
 msgctxt "@info server address"
 msgid "Changes sent to %1."
 msgstr "Änderungen an %1 gesendet."
 
-#: app/dialogs/failuretexts.cpp:73
+#: app/dialogs/failuretexts.cpp:80
 #, kde-format
 msgctxt "@info"
 msgid "There is nothing to send: the server already has all the commits."
 msgstr "Es gibt nichts zu senden: Der Server hat schon alle Einträge."
 
-#: app/dialogs/failuretexts.cpp:77 app/window/contextbar.cpp:183
+#: app/dialogs/failuretexts.cpp:84 app/window/contextbar.cpp:183
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1047,25 +1077,25 @@ msgstr ""
 "Sie sehen einen bestimmten Eintrag außerhalb jedes Zweigs. Das Senden bleibt "
 "aus, bis Sie zu einem Zweig zurückkehren."
 
-#: app/dialogs/failuretexts.cpp:80 app/dialogs/historydialog.cpp:166
+#: app/dialogs/failuretexts.cpp:87 app/dialogs/historydialog.cpp:166
 #, kde-format
 msgctxt "@info"
 msgid "There are no commits in this repository yet."
 msgstr "In diesem Repository gibt es noch keine Einträge."
 
-#: app/dialogs/failuretexts.cpp:82 app/dialogs/failuretexts.cpp:129
+#: app/dialogs/failuretexts.cpp:89 app/dialogs/failuretexts.cpp:136
 #, kde-format
 msgctxt "@info"
 msgid "This repository is not connected to a server yet."
 msgstr "Dieses Repository ist noch mit keinem Server verbunden."
 
-#: app/dialogs/failuretexts.cpp:84
+#: app/dialogs/failuretexts.cpp:91
 #, kde-format
 msgctxt "@info"
 msgid "The server has changes that you do not have yet."
 msgstr "Der Server hat Änderungen, die Sie noch nicht haben."
 
-#: app/dialogs/failuretexts.cpp:88 app/dialogs/failuretexts.cpp:133
+#: app/dialogs/failuretexts.cpp:95 app/dialogs/failuretexts.cpp:140
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1075,14 +1105,14 @@ msgstr ""
 "Das Repository auf dem Server wurde mit eigenen Dateien angelegt (etwa einem "
 "README oder einer Lizenz) und hat keinen gemeinsamen Verlauf mit Ihrem."
 
-#: app/dialogs/failuretexts.cpp:92
+#: app/dialogs/failuretexts.cpp:99
 #, kde-format
 msgctxt "@info"
 msgid "The server refused the changes. Its message is in the details."
 msgstr ""
 "Der Server hat die Änderungen abgelehnt. Seine Meldung steht in den Details."
 
-#: app/dialogs/failuretexts.cpp:96
+#: app/dialogs/failuretexts.cpp:103
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1092,7 +1122,7 @@ msgstr ""
 "Der Server hat eine zu große Datei abgelehnt: GitHub nimmt keine Dateien "
 "über 100 MB an."
 
-#: app/dialogs/failuretexts.cpp:97
+#: app/dialogs/failuretexts.cpp:104
 #, kde-format
 msgctxt "@info file name"
 msgid ""
@@ -1102,19 +1132,19 @@ msgstr ""
 "Der Server hat die Datei %1 abgelehnt, sie ist zu groß: GitHub nimmt keine "
 "Dateien über 100 MB an."
 
-#: app/dialogs/failuretexts.cpp:99
+#: app/dialogs/failuretexts.cpp:106
 #, kde-format
 msgctxt "@info"
 msgid "Sending was canceled. Nothing changed on the server."
 msgstr "Das Senden wurde abgebrochen. Auf dem Server hat sich nichts geändert."
 
-#: app/dialogs/failuretexts.cpp:106 app/dialogs/failuretexts.cpp:159
+#: app/dialogs/failuretexts.cpp:113 app/dialogs/failuretexts.cpp:166
 #, kde-format
 msgctxt "@info"
 msgid "If you use a token, it may have expired."
 msgstr "Wenn Sie ein Token verwenden, ist es vielleicht abgelaufen."
 
-#: app/dialogs/failuretexts.cpp:120
+#: app/dialogs/failuretexts.cpp:127
 #, kde-format
 msgctxt "@info"
 msgid "Received %1 commit from the server."
@@ -1122,19 +1152,19 @@ msgid_plural "Received %1 commits from the server."
 msgstr[0] "%1 Eintrag vom Server empfangen."
 msgstr[1] "%1 Einträge vom Server empfangen."
 
-#: app/dialogs/failuretexts.cpp:122
+#: app/dialogs/failuretexts.cpp:129
 #, kde-format
 msgctxt "@info"
 msgid "You already have everything that is on the server."
 msgstr "Sie haben schon alles, was auf dem Server ist."
 
-#: app/dialogs/failuretexts.cpp:124
+#: app/dialogs/failuretexts.cpp:131
 #, kde-format
 msgctxt "@info branch name"
 msgid "The server does not have the branch %1 yet."
 msgstr "Der Server hat den Zweig %1 noch nicht."
 
-#: app/dialogs/failuretexts.cpp:127
+#: app/dialogs/failuretexts.cpp:134
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1144,7 +1174,7 @@ msgstr ""
 "Sie sehen einen bestimmten Eintrag außerhalb jedes Zweigs. Kehren Sie zu "
 "einem Zweig zurück, um zu empfangen."
 
-#: app/dialogs/failuretexts.cpp:137
+#: app/dialogs/failuretexts.cpp:144
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1154,7 +1184,7 @@ msgstr ""
 "Einige Änderungen des Servers stehen im Konflikt mit Ihren. Lösen Sie die "
 "Konflikte, um das Empfangen abzuschließen."
 
-#: app/dialogs/failuretexts.cpp:141
+#: app/dialogs/failuretexts.cpp:148
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1164,7 +1194,7 @@ msgstr ""
 "Sie haben noch nicht eingetragene Änderungen. Tragen Sie sie ein (Senden) "
 "oder verwerfen Sie sie, bevor Sie mit Neuanwenden (Rebase) empfangen."
 
-#: app/dialogs/failuretexts.cpp:145
+#: app/dialogs/failuretexts.cpp:152
 #, kde-format
 msgctxt "@info list of files"
 msgid ""
@@ -1174,7 +1204,7 @@ msgstr ""
 "Sie haben noch nicht eingetragene Änderungen in Dateien, die auch der Server "
 "geändert hat: %1. Tragen Sie sie ein (Senden), bevor Sie empfangen."
 
-#: app/dialogs/failuretexts.cpp:150
+#: app/dialogs/failuretexts.cpp:157
 #, kde-format
 msgctxt "@info list of files"
 msgid ""
@@ -1185,14 +1215,14 @@ msgstr ""
 "Server kommen: %1. Tragen Sie sie ein oder benennen Sie sie um, bevor Sie "
 "empfangen."
 
-#: app/dialogs/failuretexts.cpp:153
+#: app/dialogs/failuretexts.cpp:160
 #, kde-format
 msgctxt "@info"
 msgid "Receiving was canceled. Nothing changed in your files."
 msgstr ""
 "Das Empfangen wurde abgebrochen. An Ihren Dateien hat sich nichts geändert."
 
-#: app/dialogs/failuretexts.cpp:176 app/window/contextbar.cpp:250
+#: app/dialogs/failuretexts.cpp:183 app/window/contextbar.cpp:250
 #, kde-format
 msgctxt "@action:button"
 msgid "Details"
@@ -2843,7 +2873,12 @@ msgid ""
 "run every time Br Waypoint reads the state of its files, even without a "
 "click. Only trust filters you set up yourself, such as git-crypt or Git LFS, "
 "in repositories from a source you know."
-msgstr "Wenn Sie den Filtern von %1 vertrauen, laufen vom Repository konfigurierte Programme (%2) jedes Mal, wenn Br Waypoint den Zustand seiner Dateien liest, auch ohne Klick. Vertrauen Sie nur Filtern, die Sie selbst eingerichtet haben, etwa git-crypt oder Git LFS, in Repositorys aus einer Quelle, die Sie kennen."
+msgstr ""
+"Wenn Sie den Filtern von %1 vertrauen, laufen vom Repository konfigurierte "
+"Programme (%2) jedes Mal, wenn Br Waypoint den Zustand seiner Dateien liest, "
+"auch ohne Klick. Vertrauen Sie nur Filtern, die Sie selbst eingerichtet "
+"haben, etwa git-crypt oder Git LFS, in Repositorys aus einer Quelle, die Sie "
+"kennen."
 
 #: app/views/folderview.cpp:334
 #, kde-format
@@ -3165,7 +3200,11 @@ msgid ""
 "For safety, Br Waypoint does not run them when it reads the state of the "
 "files by itself, so files that use them may show as changed when they are "
 "not."
-msgstr "Dieses Repository hat eigene Filter (%1), etwa git-crypt oder Git LFS. Aus Sicherheitsgründen führt Br Waypoint sie nicht aus, wenn es den Zustand der Dateien von sich aus liest; Dateien, die sie verwenden, können daher als geändert erscheinen, obwohl sie es nicht sind."
+msgstr ""
+"Dieses Repository hat eigene Filter (%1), etwa git-crypt oder Git LFS. Aus "
+"Sicherheitsgründen führt Br Waypoint sie nicht aus, wenn es den Zustand der "
+"Dateien von sich aus liest; Dateien, die sie verwenden, können daher als "
+"geändert erscheinen, obwohl sie es nicht sind."
 
 #: app/window/contextbar.cpp:201
 #, kde-format
@@ -3383,7 +3422,9 @@ msgctxt "@info:tooltip"
 msgid ""
 "Run the repository's own filters (git-crypt, Git LFS) also when reading the "
 "state of the files"
-msgstr "Die eigenen Filter des Repositorys (git-crypt, Git LFS) auch beim Lesen des Dateizustands ausführen"
+msgstr ""
+"Die eigenen Filter des Repositorys (git-crypt, Git LFS) auch beim Lesen des "
+"Dateizustands ausführen"
 
 #: app/window/mainwindow.cpp:658
 #, kde-format
@@ -3454,3 +3495,12 @@ msgstr "Terminal"
 msgctxt "@action:inmenu Settings"
 msgid "Application &Language…"
 msgstr "Sprache der Anwen&dung …"
+
+#, kde-format
+#~ msgctxt "@info address"
+#~ msgid ""
+#~ "This is the address shown in the browser. To connect with your SSH key, "
+#~ "use its SSH form: %1"
+#~ msgstr ""
+#~ "Das ist die Adresse aus dem Browser. Um sich mit Ihrem SSH-Schlüssel zu "
+#~ "verbinden, verwenden Sie ihre SSH-Form: %1"

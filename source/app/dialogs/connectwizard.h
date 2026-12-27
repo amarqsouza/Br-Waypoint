@@ -74,6 +74,7 @@ public:
     /// The current address of "origin", credentials masked; empty when there is none.
     QString currentServerAddress() const;
     QString addressMessage() const;
+    /// For the address that was typed or, before that, for the current one.
     bool isSshFormOffered() const;
     void useSshForm();
     void useAddressWithoutCredential();
@@ -117,6 +118,7 @@ private:
     /// Fills the address, unless the user typed one.
     void prefillAddress(const QString &address);
     bool confirmAddressChange();
+    void addSshFormAction(KMessageWidget *message);
     void testFinished(GitJob *job);
     void enterTestPage();
     void save();
@@ -133,7 +135,12 @@ private:
     bool m_hasCommits = false;
     bool m_serverCreated = false;
     QString m_withoutCredentials;
+    /// The SSH form of the address on the screen, or of the current one if there is none.
     QString m_sshForm;
+    /// What the address became when leaving the page, because the connection is through SSH.
+    QString m_convertedAddress;
+    /// An own key, to offer the SSH form where the connection was not asked about.
+    bool m_hasSshKey = false;
     QString m_lastPrefill;
     TestState m_testState = TestState::NotRun;
     QString m_testedAddress;

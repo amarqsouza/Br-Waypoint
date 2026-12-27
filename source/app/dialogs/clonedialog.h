@@ -37,6 +37,9 @@ public:
     QString messageText() const;
     bool isUseWithoutCredentialOffered() const;
     void useWithoutCredential();
+    /// An https:// address of GitHub or GitLab, on a computer with an SSH key (seção 7.2.3).
+    bool isSshFormOffered() const;
+    void useSshForm();
 
 Q_SIGNALS:
     /// The clone is ready: open it.
@@ -60,6 +63,8 @@ private:
     QPointer<GitJob> m_job;
     bool m_folderEdited = false;
     QString m_withoutCredentials;
+    QString m_sshForm;
+    bool m_hasSshKey = false;
 
     QLineEdit *m_address = nullptr;
     QLineEdit *m_folder = nullptr;

@@ -22,6 +22,8 @@ namespace FailureTexts
 QString forFailure(GitFailure failure);
 /// Why an address typed by the user is not accepted (seção 7.2.3); empty when it is.
 QString forAddress(const RemoteAddress &address);
+/// Why the SSH form of an https:// address is better, on a computer with a key (seção 7.2.3).
+QString sshFormHint(const QString &sshForm);
 
 struct SendMessage {
     int type = 0; ///< KMessageWidget::MessageType

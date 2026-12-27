@@ -1,5 +1,6 @@
 #include "clonedialog.h"
 
+#include "auth/sshkeys.h"
 #include "dialogs/failuretexts.h"
 #include "operations/gitfailure.h"
 #include "operations/remoteaddress.h"
@@ -28,6 +29,7 @@ CloneDialog::CloneDialog(GitRunner *runner, const QString &parentFolder, QWidget
     : QDialog(parent)
     , m_runner(runner)
     , m_parentFolder(QDir::cleanPath(parentFolder))
+    , m_hasSshKey(!SshKeys::find(SshKeys::directory(QDir::homePath())).isEmpty())
 {
     setWindowTitle(i18nc("@title:window", "Clone Here"));
 
@@ -125,6 +127,7 @@ void CloneDialog::addressEdited()
 bool CloneDialog::validate()
 {
     m_withoutCredentials.clear();
+    m_sshForm.clear();
     const RemoteAddress address = RemoteAddress::parse(m_address->text());
     const QString name = folderName();
 
@@ -153,6 +156,13 @@ bool CloneDialog::validate()
             }
         } else if (!folderProblem.isEmpty() && address.isValid()) {
             FailureTexts::show(m_message, KMessageWidget::Warning, folderProblem);
+        } else if (m_hasSshKey && address.kind == RemoteAddress::Kind::Https && !address.sshForm().isEmpty()) {
+            // Only an offer: to copy a repository of someone else, HTTPS asks for nothing.
+            m_sshForm = address.sshForm();
+            FailureTexts::show(m_message, KMessageWidget::Information, FailureTexts::sshFormHint(m_sshForm));
+            auto *use = new QAction(QIcon::fromTheme(QStringLiteral("network-connect")), i18nc("@action:button", "Use the SSH Form"), m_message);
+            connect(use, &QAction::triggered, this, &CloneDialog::useSshForm);
+            m_message->addAction(use);
         } else {
             m_message->hide();
         }
@@ -171,6 +181,18 @@ void CloneDialog::useWithoutCredential()
 {
     if (!m_withoutCredentials.isEmpty()) {
         setAddress(m_withoutCredentials);
+    }
+}
+
+bool CloneDialog::isSshFormOffered() const
+{
+    return !m_sshForm.isEmpty() && !m_message->isHidden();
+}
+
+void CloneDialog::useSshForm()
+{
+    if (!m_sshForm.isEmpty()) {
+        setAddress(m_sshForm);
     }
 }
 

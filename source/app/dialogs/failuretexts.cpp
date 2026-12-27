@@ -61,6 +61,13 @@ QString forAddress(const RemoteAddress &address)
     return {};
 }
 
+QString sshFormHint(const QString &sshForm)
+{
+    return i18nc("@info address",
+                 "With an https:// address, sending asks for a user name and a token. This computer has an SSH key: to use it, change to the SSH form of the address, %1",
+                 sshForm);
+}
+
 SendMessage forSendResult(const SendResult &result)
 {
     const QString kept = i18nc("@info", "Your commits stay saved on this computer.");

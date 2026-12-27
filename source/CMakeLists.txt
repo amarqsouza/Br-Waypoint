@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.31)
 
-project(br-waypoint VERSION 0.1.0 LANGUAGES CXX)
+project(br-waypoint VERSION 0.1.1 LANGUAGES CXX)
 
 # Versões mínimas: as do Debian 13 (trixie), as mais antigas entre os alvos.
 # Levantadas em 10/12/2026 com apt-cache policy (specs.md, seções 4.1 e 16, item 11):
